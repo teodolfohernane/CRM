@@ -1,0 +1,14 @@
+[27-Aug-2025 21:53:49 UTC] PHP Parse error:  syntax error, unexpected identifier "f5", expecting ")" in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/test.php on line 8
+[27-Aug-2025 21:53:59 UTC] PHP Parse error:  syntax error, unexpected identifier "f5", expecting ")" in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/test.php on line 8
+[27-Aug-2025 21:54:59 UTC] PHP Parse error:  syntax error, unexpected identifier "f5", expecting ")" in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/test.php on line 11
+[28-Aug-2025 18:13:20 UTC] PHP Warning:  require_once(../config/db.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php on line 6
+[28-Aug-2025 18:13:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php on line 6
+[28-Aug-2025 18:15:58 UTC] PHP Warning:  Undefined variable $conn in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php on line 80
+[28-Aug-2025 18:15:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php:15
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php(80): getTokenFromDB()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch/api/motive.php on line 15

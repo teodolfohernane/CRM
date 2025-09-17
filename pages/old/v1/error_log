@@ -1,0 +1,417 @@
+[30-Jun-2025 17:02:04 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[30-Jun-2025 17:02:04 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[30-Jun-2025 17:02:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[30-Jun-2025 17:02:38 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[01-Jul-2025 03:33:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 03:33:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 03:34:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[01-Jul-2025 03:34:20 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[01-Jul-2025 03:34:26 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[01-Jul-2025 03:34:45 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[01-Jul-2025 03:35:35 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[01-Jul-2025 03:35:38 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[01-Jul-2025 03:35:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[01-Jul-2025 03:35:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[01-Jul-2025 03:36:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 03:36:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 03:37:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 03:37:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 03:38:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 03:38:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 03:44:44 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[01-Jul-2025 03:44:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 03:44:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 03:46:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[01-Jul-2025 03:47:06 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_payroll.php on line 84
+[01-Jul-2025 03:47:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[01-Jul-2025 03:47:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[01-Jul-2025 03:47:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[01-Jul-2025 03:48:38 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[01-Jul-2025 03:49:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[01-Jul-2025 03:49:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[01-Jul-2025 03:49:28 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[01-Jul-2025 03:49:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/unconfirmed_loans.php on line 119
+[01-Jul-2025 03:49:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[01-Jul-2025 03:50:09 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[01-Jul-2025 03:50:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[01-Jul-2025 03:51:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[01-Jul-2025 12:44:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 12:44:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 12:45:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[01-Jul-2025 12:46:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[01-Jul-2025 12:46:31 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[01-Jul-2025 12:46:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[01-Jul-2025 12:48:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[01-Jul-2025 12:48:42 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[01-Jul-2025 12:48:45 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[01-Jul-2025 17:09:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[01-Jul-2025 17:09:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[01-Jul-2025 17:20:14 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[01-Jul-2025 17:20:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[03-Jul-2025 01:27:06 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[03-Jul-2025 01:27:06 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[03-Jul-2025 01:27:47 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[03-Jul-2025 01:27:58 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[03-Jul-2025 01:29:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[03-Jul-2025 01:29:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[03-Jul-2025 01:30:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[03-Jul-2025 01:30:52 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[03-Jul-2025 01:30:59 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[03-Jul-2025 01:31:01 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[03-Jul-2025 01:31:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[03-Jul-2025 01:32:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[03-Jul-2025 01:32:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[03-Jul-2025 01:32:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[03-Jul-2025 01:40:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[03-Jul-2025 01:40:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[03-Jul-2025 01:40:58 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[07-Jul-2025 12:52:18 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:52:18 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:52:37 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:52:37 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:52:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:52:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:52:48 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:52:48 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:54:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:54:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:54:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[07-Jul-2025 12:55:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:55:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:56:12 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[07-Jul-2025 12:56:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:56:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 12:56:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 12:56:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:12:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:12:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:13:03 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:13:03 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:13:06 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:13:06 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:13:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:13:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:13:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:13:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:14:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:14:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:59:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:59:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:59:23 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:59:23 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 13:59:26 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 13:59:26 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:04:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:04:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:18 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:18 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:20 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:20 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[07-Jul-2025 14:08:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[07-Jul-2025 14:08:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[07-Jul-2025 14:08:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 13:21:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 13:21:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 13:21:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 13:21:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 13:23:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 13:23:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 13:31:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 13:31:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 13:57:25 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[08-Jul-2025 13:59:29 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[08-Jul-2025 15:54:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 15:54:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 15:58:50 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 15:58:50 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 15:59:29 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[08-Jul-2025 15:59:29 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[08-Jul-2025 15:59:33 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[08-Jul-2025 16:00:10 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[08-Jul-2025 16:00:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[08-Jul-2025 16:00:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_payroll.php on line 84
+[08-Jul-2025 16:00:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[08-Jul-2025 16:00:25 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[08-Jul-2025 16:00:26 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[08-Jul-2025 16:01:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[08-Jul-2025 16:01:32 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[08-Jul-2025 16:01:37 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[08-Jul-2025 16:01:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[08-Jul-2025 16:01:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[08-Jul-2025 16:02:04 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[08-Jul-2025 16:02:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[09-Jul-2025 16:25:12 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[09-Jul-2025 16:25:12 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[09-Jul-2025 16:25:31 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[09-Jul-2025 16:25:31 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[09-Jul-2025 16:25:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[09-Jul-2025 16:26:05 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[09-Jul-2025 16:27:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[09-Jul-2025 16:27:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[09-Jul-2025 16:27:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[09-Jul-2025 16:27:18 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[09-Jul-2025 16:27:48 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[09-Jul-2025 16:28:24 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[09-Jul-2025 16:28:25 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[09-Jul-2025 16:28:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[09-Jul-2025 16:28:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[09-Jul-2025 16:37:47 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[09-Jul-2025 16:37:47 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[09-Jul-2025 16:43:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[09-Jul-2025 16:43:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[09-Jul-2025 16:43:32 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[09-Jul-2025 16:43:35 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[11-Jul-2025 00:06:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 00:06:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 00:07:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[11-Jul-2025 00:07:52 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 00:08:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[11-Jul-2025 00:08:35 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[11-Jul-2025 00:08:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[11-Jul-2025 00:09:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 00:09:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_loads.php on line 98
+[11-Jul-2025 00:09:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 00:09:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 00:14:49 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 00:15:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 00:20:23 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 00:21:01 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 00:21:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:04:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 01:04:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 01:04:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:05:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 01:08:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:08:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_loads.php on line 98
+[11-Jul-2025 01:10:14 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:10:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 01:16:49 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:38:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 01:41:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:42:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:42:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:42:40 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:42:50 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:42:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:43:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:43:09 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:43:17 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:43:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:43:31 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:43:42 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:43:47 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:43:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 01:44:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:56:05 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 01:56:07 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 02:03:28 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 02:04:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 02:09:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 02:13:14 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 02:22:03 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 03:11:10 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 03:11:10 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 03:11:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 03:11:24 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 03:13:52 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 03:13:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 03:17:23 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 03:17:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[11-Jul-2025 03:18:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 03:18:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 03:18:54 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 03:19:08 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[11-Jul-2025 03:19:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_payroll.php on line 84
+[11-Jul-2025 03:19:24 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_payroll.php on line 84
+[11-Jul-2025 03:19:38 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[11-Jul-2025 03:19:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[11-Jul-2025 03:19:51 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[11-Jul-2025 03:19:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[11-Jul-2025 03:20:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 14:31:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 14:31:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 14:32:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 14:32:55 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 14:33:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[11-Jul-2025 14:33:03 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 14:33:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 14:49:42 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/finalized_payroll.php on line 88
+[11-Jul-2025 14:51:20 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/finalized_payroll.php on line 88
+[11-Jul-2025 17:34:49 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 17:34:49 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 17:35:08 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 17:35:08 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 17:35:15 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[11-Jul-2025 17:35:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 17:35:43 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 17:36:48 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 17:41:28 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 17:44:07 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[11-Jul-2025 18:05:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[11-Jul-2025 18:05:58 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 18:06:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[11-Jul-2025 20:33:37 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[11-Jul-2025 20:33:37 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[11-Jul-2025 20:33:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:33:52 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/edit_load.php on line 91
+[11-Jul-2025 20:34:01 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:34:40 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[11-Jul-2025 20:37:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:37:16 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/processed_loads.php on line 98
+[11-Jul-2025 20:37:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:37:23 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/pending_loads.php on line 98
+[11-Jul-2025 20:37:57 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:38:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/confirmed_loads.php on line 98
+[11-Jul-2025 20:38:05 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:38:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/processed_loads.php on line 98
+[11-Jul-2025 20:38:29 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[11-Jul-2025 20:38:35 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/add_load.php on line 64
+[12-Jul-2025 16:16:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[12-Jul-2025 16:16:41 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[12-Jul-2025 16:17:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[12-Jul-2025 16:17:21 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[12-Jul-2025 16:17:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[12-Jul-2025 16:17:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[12-Jul-2025 16:17:34 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[12-Jul-2025 16:17:50 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:17:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:17:56 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:18:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/tolls.php on line 154
+[12-Jul-2025 16:19:13 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/view_toll.php on line 185
+[12-Jul-2025 16:19:29 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php on line 79
+[12-Jul-2025 16:19:33 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dispatch_authority_report.php on line 121
+[12-Jul-2025 16:19:39 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[12-Jul-2025 16:19:53 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[12-Jul-2025 16:20:03 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loads.php on line 209
+[12-Jul-2025 16:20:11 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[12-Jul-2025 16:20:46 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lampugnano.php on line 166
+[12-Jul-2025 16:21:22 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/lease_purchase.php on line 102
+[12-Jul-2025 16:23:27 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/payroll.php on line 75
+[12-Jul-2025 16:23:30 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:23:32 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:24:00 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/all_payroll.php on line 110
+[12-Jul-2025 16:33:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[12-Jul-2025 16:33:02 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[13-Jul-2025 18:22:33 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 155
+[13-Jul-2025 18:22:33 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php on line 172
+[13-Jul-2025 18:22:36 UTC] PHP Warning:  Trying to access array offset on false in /home/xj5w46vvqdmp/public_html/projectasset/pages/loans.php on line 114
+[14-Jul-2025 13:06:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:06:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:06:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:06:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:06:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:07:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:09:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:10:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:10:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:11:28 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:12:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:13:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 15:05:41 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:05:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:05:46 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:05:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:21 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:23 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:23 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 15:06:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/dashboard.php(133): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 17:05:10 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 17:05:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php(58): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 17:09:01 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3
+[14-Jul-2025 17:09:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/users.php(58): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 3

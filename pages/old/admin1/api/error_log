@@ -1,0 +1,70 @@
+[14-Jul-2025 17:20:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php:9
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php(9): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php on line 9
+[14-Jul-2025 17:20:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblquote' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php:6
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php(6): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php on line 6
+[14-Jul-2025 17:21:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php:9
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php(9): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/session_info.php on line 9
+[14-Jul-2025 17:28:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblquote' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php:6
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php(6): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/qoute_of_the_day.php on line 6
+[14-Jul-2025 17:57:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[14-Jul-2025 17:59:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[14-Jul-2025 17:59:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[14-Jul-2025 18:06:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[14-Jul-2025 18:09:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[15-Jul-2025 00:16:28 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[15-Jul-2025 00:27:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[15-Jul-2025 17:48:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[15-Jul-2025 17:50:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5
+[18-Jul-2025 19:56:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php(5): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/api/get_user_permission.php on line 5

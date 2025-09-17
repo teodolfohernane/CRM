@@ -1,0 +1,19 @@
+Array
+(
+    [driver_id] => 45
+    [file_type] => Write-Up
+    [notes] => cc
+)
+Array
+(
+    [file] => Array
+        (
+            [name] => klien-resume (1).pdf (1).pdf
+            [full_path] => klien-resume (1).pdf (1).pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php8AA3.tmp
+            [error] => 0
+            [size] => 205918
+        )
+
+)

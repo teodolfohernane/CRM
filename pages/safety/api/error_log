@@ -1,0 +1,459 @@
+[28-Jul-2025 10:35:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:35:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:36:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:36:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:36:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/claims.php:273
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/claims.php on line 273
+[28-Jul-2025 10:37:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:37:31 UTC] getScreeningData called
+[28-Jul-2025 10:37:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:37:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:37:38 UTC] getScreeningData called
+[28-Jul-2025 10:37:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:37:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:37:42 UTC] getScreeningData called
+[28-Jul-2025 10:37:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:39:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:39:22 UTC] getScreeningData called
+[28-Jul-2025 10:39:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:39:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:39:25 UTC] getScreeningData called
+[28-Jul-2025 10:39:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:39:35 UTC] getScreeningData called
+[28-Jul-2025 10:39:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:67
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1044): HiringManagementAPI->getScreeningData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 67
+[28-Jul-2025 10:39:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:141
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1057): HiringManagementAPI->getRoadTestData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 141
+[28-Jul-2025 10:39:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php:252
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php(1065): HiringManagementAPI->getOrientationData()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/hiring_management.php on line 252
+[28-Jul-2025 10:39:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:39:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 10:40:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 10:40:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 11:41:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 11:41:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 11:41:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 11:41:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 11:41:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 11:41:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 11:41:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 12:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 12:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 12:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 12:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 31
+[28-Jul-2025 12:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 12:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:179
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(556): DriverApplicationAPI->getApplications()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 179
+[28-Jul-2025 12:11:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 22
+[28-Jul-2025 12:15:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 9
+[28-Jul-2025 12:15:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 9
+[28-Jul-2025 12:15:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:17
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(546): DriverApplicationAPI->__construct()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 17
+[28-Jul-2025 12:15:40 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/safety_alerts.php on line 9
+[28-Jul-2025 12:15:41 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php:17
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php(546): DriverApplicationAPI->__construct()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/driver_applications.php on line 17
+[28-Jul-2025 12:15:41 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 9
+[28-Jul-2025 12:15:41 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/maintenance_schedules.php on line 9
+[28-Jul-2025 12:29:12 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 49
+    [csrf_token] => 4c96ceeb06b423b49a5f697ea36a89aac80e0fae84fbda061a2877a8f1749e08
+)
+
+[28-Jul-2025 12:59:08 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [session_row_id] => 53
+)
+
+[28-Jul-2025 15:24:36 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[28-Jul-2025 15:24:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[28-Jul-2025 15:24:40 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 15:24:48 UTC] SESSION: Array
+(
+)
+
+[28-Jul-2025 15:25:59 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 15:32:13 UTC] SESSION: Array
+(
+    [user_id] => 1
+    [user_type] => dispatch
+    [csrf_token] => 3a168cc8d9b32fde2b02c8344ceb55150a2924f41b36b2a6df0a9b5f487fd99e
+)
+
+[28-Jul-2025 15:37:56 UTC] SESSION: Array
+(
+    [user_id] => 1
+    [user_type] => dispatch
+    [csrf_token] => 3a168cc8d9b32fde2b02c8344ceb55150a2924f41b36b2a6df0a9b5f487fd99e
+)
+
+[28-Jul-2025 16:24:59 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 16:25:03 UTC] SESSION: Array
+(
+    [user_id] => 1
+    [user_type] => dispatch
+    [csrf_token] => 3a168cc8d9b32fde2b02c8344ceb55150a2924f41b36b2a6df0a9b5f487fd99e
+)
+
+[28-Jul-2025 16:25:09 UTC] SESSION: Array
+(
+    [user_id] => 1
+    [user_type] => dispatch
+    [csrf_token] => 3a168cc8d9b32fde2b02c8344ceb55150a2924f41b36b2a6df0a9b5f487fd99e
+)
+
+[28-Jul-2025 16:25:13 UTC] SESSION: Array
+(
+    [user_id] => 1
+    [user_type] => dispatch
+    [csrf_token] => 3a168cc8d9b32fde2b02c8344ceb55150a2924f41b36b2a6df0a9b5f487fd99e
+)
+
+[28-Jul-2025 16:25:33 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 16:41:52 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 16:56:58 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [user_id] => 16
+    [session_row_id] => 80
+    [csrf_token] => 151d6ac1379fa3696b10e7f354cd1cfdf4ee5504d5ac9bdb5c4f00ed1cc18240
+)
+
+[28-Jul-2025 17:08:13 UTC] PHP Warning:  Array to string conversion in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/training_logs.php on line 208
+[28-Jul-2025 17:13:59 UTC] PHP Warning:  Array to string conversion in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/training_logs.php on line 208
+[28-Jul-2025 17:20:15 UTC] PHP Warning:  Array to string conversion in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/training_logs.php on line 208
+[28-Jul-2025 17:31:43 UTC] PHP Warning:  Array to string conversion in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/training_logs.php on line 208
+[28-Jul-2025 18:13:28 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [user_id] => 18
+    [admin_name] => Charmz
+    [user_type] => safety
+    [session_row_id] => 7
+)
+
+[01-Aug-2025 12:03:10 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_drivers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[01-Aug-2025 12:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset1/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/safety/api/get_insurance_providers.php on line 2
+[07-Aug-2025 16:04:42 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmel - Dispatch
+    [user_type] => safety
+    [user_id] => 18
+    [session_row_id] => 34
+    [csrf_token] => 399351cf6c7b87ecceeae22f3b68d806755892bacd3137f9d497000d88943779
+    [safety_name] => Charmel - Safety
+    [safety_email] => workwithcharmel@gmail.com
+)
+
+[07-Aug-2025 16:05:13 UTC] SESSION: Array
+(
+    [admin_id] => 18
+    [admin_name] => Charmel - Dispatch
+    [user_type] => safety
+    [user_id] => 18
+    [session_row_id] => 34
+    [csrf_token] => 399351cf6c7b87ecceeae22f3b68d806755892bacd3137f9d497000d88943779
+    [safety_name] => Charmel - Safety
+    [safety_email] => workwithcharmel@gmail.com
+)
+

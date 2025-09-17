@@ -1,0 +1,11 @@
+Updating lease payment: 14
+Updating lease payment: 14
+Updating lease payment: 14
+Updating lease payment: 15
+Updating lease payment: 14
+SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`projectasset`.`tbllease_purchase_payments`, CONSTRAINT `tbllease_purchase_payments_ibfk_3` FOREIGN KEY (`confirmed_by`) REFERENCES `tbladmin` (`id`))
+SQL Error: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`projectasset`.`tbllease_purchase_payments`, CONSTRAINT `tbllease_purchase_payments_ibfk_3` FOREIGN KEY (`confirmed_by`) REFERENCES `tbladmin` (`id`))
+FORCED: payment_id: 14, rows: 1
+FORCED: payment_id: 16, rows: 1
+FORCED: payment_id: 17, rows: 1
+FORCED: payment_id: 18, rows: 1

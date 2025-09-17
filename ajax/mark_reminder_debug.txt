@@ -1,0 +1,29 @@
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: POST
+REQUEST_METHOD: POST
+reminder_id: 3, recipient_id: 7
+reminder_id: 3, recipient_id: 7
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: POST
+REQUEST_METHOD: POST
+reminder_id: 1, recipient_id: 7
+reminder_id: 1, recipient_id: 7
+REQUEST_METHOD: POST
+reminder_id: 3, recipient_id: 7
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: GET
+REQUEST_METHOD: POST
+reminder_id: 3, recipient_id: 7
+REQUEST_METHOD: POST
+reminder_id: 1, recipient_id: 7
+REQUEST_METHOD: POST
+reminder_id: 1, recipient_id: 7
+REQUEST_METHOD: POST
+reminder_id: 1, recipient_id: 7

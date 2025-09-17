@@ -1,0 +1,73 @@
+[28-Jul-2025 06:51:37 UTC] PHP Warning:  move_uploaded_file(/home/xj5w46vvqdmp/public_html/uploads/logo1753685497.jpg): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 06:51:37 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpMehJYS' to '/home/xj5w46vvqdmp/public_html/uploads/logo1753685497.jpg' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 06:52:35 UTC] PHP Warning:  move_uploaded_file(/home/xj5w46vvqdmp/public_html/uploads/logo1753685555.jpg): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 06:52:35 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpk2lkhA' to '/home/xj5w46vvqdmp/public_html/uploads/logo1753685555.jpg' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 07:32:12 UTC] PHP Warning:  move_uploaded_file(/home/xj5w46vvqdmp/public_html/uploads/logo1753687932.png): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 07:32:12 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpIlh6tS' to '/home/xj5w46vvqdmp/public_html/uploads/logo1753687932.png' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_update_system.php on line 24
+[28-Jul-2025 15:38:14 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:40:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:42:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:43:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:43:42 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:43:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:54:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:215
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(215): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 215
+[28-Jul-2025 15:57:04 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:04:11 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:04:33 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:04:38 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:05:35 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:06:15 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:06:27 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:06:43 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:08:07 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:08:27 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:08:33 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:08:49 UTC] PHP Parse error:  syntax error, unexpected variable "$is_ajax" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 5
+[28-Jul-2025 16:38:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:221
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(221): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 221
+[28-Jul-2025 16:38:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:221
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(221): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 221
+[28-Jul-2025 16:38:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:221
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(221): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 221
+[28-Jul-2025 16:38:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'company' cannot be null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php:221
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php(221): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_user.php on line 221

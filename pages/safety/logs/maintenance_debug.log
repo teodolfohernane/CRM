@@ -1,0 +1,880 @@
+POST DATA: Array
+(
+    [driver_id] => 26
+    [vehicle_type] => dsdds
+    [maintenance_type] => Other
+    [other_maintenance_type] => dsds
+    [description] => dsdsds
+    [cost] => 222
+    [notes] => sdsd
+    [maintenance_date] => 2025-06-25
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 26
+    [1] => dsdds
+    [2] => Other
+    [3] => dsdsds
+    [4] => 2025-06-25
+    [5] => 222
+    [6] => Pending
+    [7] => sdsd
+    [8] => 
+    [9] => maintenance_vid_685bf2ef703f8.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 26
+    [vehicle_type] => 1wqe
+    [maintenance_type] => Tire Rotation
+    [other_maintenance_type] => 
+    [description] => qweewqe
+    [maintenance_date] => 2025-07-11
+    [cost] => 12131
+    [notes] => wqeqwewq
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 26
+    [1] => 1wqe
+    [2] => Tire Rotation
+    [3] => qweewqe
+    [4] => 2025-07-11
+    [5] => 12131
+    [6] => Pending
+    [7] => wqeqwewq
+    [8] => 
+    [9] => maintenance_vid_685bf52db0890.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 25
+    [vehicle_type] => Semi
+    [maintenance_type] => Brake Inspection
+    [other_maintenance_type] => 
+    [description] => qewqweqw
+    [maintenance_date] => 2025-06-25
+    [cost] => 23234
+    [notes] => qweqweqw
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 25
+    [1] => Semi
+    [2] => Brake Inspection
+    [3] => qewqweqw
+    [4] => 2025-06-25
+    [5] => 23234
+    [6] => Pending
+    [7] => qweqweqw
+    [8] => 
+    [9] => maintenance_vid_685bf5566d7f1.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 25
+    [vehicle_type] => Truck
+    [maintenance_type] => Other
+    [other_maintenance_type] => SAMPLE
+    [description] => asdasd
+    [maintenance_date] => 2025-07-04
+    [cost] => 2313
+    [notes] => adsdsa
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 25
+    [1] => Truck
+    [2] => Other
+    [3] => asdasd
+    [4] => 2025-07-04
+    [5] => 2313
+    [6] => Pending
+    [7] => adsdsa
+    [8] => 
+    [9] => maintenance_vid_685bf575f06bb.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 25
+    [vehicle_type] => Semi
+    [maintenance_type] => SAMPLEs
+    [other_maintenance_type] => SAMPLEs
+    [description] => ss
+    [maintenance_date] => 2025-06-25
+    [cost] => 222
+    [notes] => ss
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 25
+    [1] => Semi
+    [2] => SAMPLEs
+    [3] => ss
+    [4] => 2025-06-25
+    [5] => 222
+    [6] => Pending
+    [7] => ss
+    [8] => 
+    [9] => maintenance_vid_685bf6546c95e.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 28
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => sds
+    [maintenance_date] => 2025-06-26
+    [cost] => 12
+    [notes] => sads
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 28
+    [1] => Semi
+    [2] => Oil Change
+    [3] => sds
+    [4] => 2025-06-26
+    [5] => 12
+    [6] => Pending
+    [7] => sads
+    [8] => 
+    [9] => maintenance_vid_685d6531ea052.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 36
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => TEST
+    [maintenance_date] => 2025-06-27
+    [cost] => 120
+    [notes] => TEST
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 36
+    [1] => Semi
+    [2] => Oil Change
+    [3] => TEST
+    [4] => 2025-06-27
+    [5] => 120
+    [6] => Pending
+    [7] => TEST
+    [8] => 
+    [9] => maintenance_vid_685d9b5e38c66.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 25
+    [vehicle_type] => 123
+    [maintenance_type] => 
+    [other_maintenance_type] => 
+    [description] => 
+    [maintenance_date] => 
+    [cost] => 123
+    [notes] => 
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 25
+    [1] => 123
+    [2] => 
+    [3] => 
+    [4] => 
+    [5] => 123
+    [6] => Pending
+    [7] => 
+    [8] => 
+    [9] => 
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => dd
+    [maintenance_date] => 2025-07-12
+    [cost] => 100
+    [notes] => dd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Oil Change
+    [3] => dd
+    [4] => 2025-07-12
+    [5] => 100
+    [6] => Pending
+    [7] => dd
+    [8] => 
+    [9] => maintenance_vid_6871172528c9d.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 6
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => dd
+    [maintenance_date] => 2025-07-15
+    [cost] => 10
+    [notes] => dd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 6
+    [1] => Semi
+    [2] => Oil Change
+    [3] => dd
+    [4] => 2025-07-15
+    [5] => 10
+    [6] => Pending
+    [7] => dd
+    [8] => 
+    [9] => maintenance_vid_68756ebe7fee1.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 4
+    [vehicle_type] => Semi
+    [maintenance_type] => Tire Rotation
+    [other_maintenance_type] => 
+    [description] => ee
+    [maintenance_date] => 2025-07-15
+    [cost] => 12
+    [notes] => ee
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 4
+    [1] => Semi
+    [2] => Tire Rotation
+    [3] => ee
+    [4] => 2025-07-15
+    [5] => 12
+    [6] => Pending
+    [7] => ee
+    [8] => 
+    [9] => maintenance_vid_68756f6cd1cc7.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => SAMPLE
+    [other_maintenance_type] => SAMPLE
+    [description] => sample
+    [maintenance_date] => 2025-07-15
+    [cost] => 3
+    [notes] => sample
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => SAMPLE
+    [3] => sample
+    [4] => 2025-07-15
+    [5] => 3
+    [6] => Pending
+    [7] => sample
+    [8] => 
+    [9] => maintenance_vid_687570436855f.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Truck
+    [maintenance_type] => tes
+    [other_maintenance_type] => tes
+    [description] => test
+    [maintenance_date] => 2025-08-01
+    [cost] => 100
+    [notes] => test
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Truck
+    [2] => tes
+    [3] => test
+    [4] => 2025-08-01
+    [5] => 100
+    [6] => Pending
+    [7] => test
+    [8] => maintenance_pic_687e78efaf576.png
+    [9] => maintenance_vid_687e78efaf971.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => SAMPLE
+    [other_maintenance_type] => SAMPLE
+    [description] => test
+    [maintenance_date] => 2025-08-09
+    [cost] => 1212
+    [notes] => test
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => SAMPLE
+    [3] => test
+    [4] => 2025-08-09
+    [5] => 1212
+    [6] => Pending
+    [7] => test
+    [8] => maintenance_pic_687e7ae18e2a7.png
+    [9] => maintenance_vid_687e7ae18ea24.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => ddd
+    [maintenance_date] => 2025-07-24
+    [cost] => 20
+    [notes] => dd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Oil Change
+    [3] => ddd
+    [4] => 2025-07-24
+    [5] => 20
+    [6] => Pending
+    [7] => dd
+    [8] => 
+    [9] => maintenance_vid_68815221941d3.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 6
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => ddd
+    [maintenance_date] => 2025-07-25
+    [cost] => 2000
+    [notes] => ddd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 6
+    [1] => Semi
+    [2] => Oil Change
+    [3] => ddd
+    [4] => 2025-07-25
+    [5] => 2000
+    [6] => Pending
+    [7] => ddd
+    [8] => 
+    [9] => maintenance_vid_688260ea7f392.mp4
+)
+
+POST DATA: Array
+(
+    [driver_id] => 4
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => daa
+    [maintenance_date] => 2025-07-25
+    [cost] => 211
+    [notes] => ddd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 4
+    [1] => Semi
+    [2] => Oil Change
+    [3] => daa
+    [4] => 2025-07-25
+    [5] => 211
+    [6] => Pending
+    [7] => ddd
+    [8] => 
+    [9] => maintenance_vid_688261a75ce38.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Tire Rotation
+    [other_maintenance_type] => 
+    [description] => ewe
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => wewe
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Tire Rotation
+    [3] => ewe
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => wewe
+    [8] => 
+    [9] => maintenance_vid_68826361ecb8c.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Tire Rotation
+    [other_maintenance_type] => 
+    [description] => ewe
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => wewe
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Tire Rotation
+    [3] => ewe
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => wewe
+    [8] => 
+    [9] => maintenance_vid_68826361efeaf.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [vehicle_type] => 
+    [maintenance_type] => 
+    [other_maintenance_type] => 
+    [description] => 
+    [maintenance_date] => 
+    [cost] => 
+    [notes] => 
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 
+    [1] => 
+    [2] => 
+    [3] => 
+    [4] => 
+    [5] => 
+    [6] => Pending
+    [7] => 
+    [8] => 
+    [9] => 
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [vehicle_type] => 
+    [maintenance_type] => 
+    [other_maintenance_type] => 
+    [description] => 
+    [maintenance_date] => 
+    [cost] => 
+    [notes] => 
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 
+    [1] => 
+    [2] => 
+    [3] => 
+    [4] => 
+    [5] => 
+    [6] => Pending
+    [7] => 
+    [8] => 
+    [9] => 
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => weqwewq
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => 123123wqeeqw
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Oil Change
+    [3] => weqwewq
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => 123123wqeeqw
+    [8] => 
+    [9] => maintenance_vid_688263cf79d16.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Filter Replacement
+    [other_maintenance_type] => 
+    [description] => asdad
+    [maintenance_date] => 2025-07-26
+    [cost] => 231
+    [notes] => asdasd
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Filter Replacement
+    [3] => asdad
+    [4] => 2025-07-26
+    [5] => 231
+    [6] => Pending
+    [7] => asdasd
+    [8] => 
+    [9] => maintenance_vid_6882640395c38.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Truck
+    [maintenance_type] => Battery Replacement
+    [other_maintenance_type] => 
+    [description] => sadas
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => sada
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Truck
+    [2] => Battery Replacement
+    [3] => sadas
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => sada
+    [8] => 
+    [9] => maintenance_vid_68826430d0617.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => dasda
+    [other_maintenance_type] => dasda
+    [description] => dasd
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => asda
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => dasda
+    [3] => dasd
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => asda
+    [8] => 
+    [9] => maintenance_vid_688264a174b48.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => Semi
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => asd
+    [maintenance_date] => 2025-07-25
+    [cost] => 1231
+    [notes] => sada
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => Semi
+    [2] => Oil Change
+    [3] => asd
+    [4] => 2025-07-25
+    [5] => 1231
+    [6] => Pending
+    [7] => sada
+    [8] => 
+    [9] => maintenance_vid_68826690da724.mp4
+    [10] => 
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 6
+    [vehicle_type] => Semi
+    [maintenance_type] => Brake Inspection
+    [other_maintenance_type] => 
+    [description] => wqqeq
+    [maintenance_date] => 2025-07-25
+    [cost] => 12323
+    [notes] => qweqwe
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 6
+    [1] => Semi
+    [2] => Brake Inspection
+    [3] => wqqeq
+    [4] => 2025-07-25
+    [5] => 12323
+    [6] => Pending
+    [7] => qweqwe
+    [8] => 
+    [9] => maintenance_vid_68826959a2f97.mp4
+    [10] => 10
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 4
+    [vehicle_type] => 123
+    [maintenance_type] => Oil Change
+    [other_maintenance_type] => 
+    [description] => 123
+    [maintenance_date] => 2025-07-25
+    [cost] => 123
+    [notes] => qweqe
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 4
+    [1] => 123
+    [2] => Oil Change
+    [3] => 123
+    [4] => 2025-07-25
+    [5] => 123
+    [6] => Pending
+    [7] => qweqe
+    [8] => 
+    [9] => maintenance_vid_68826c47166f4.mp4
+    [10] => 10
+    [11] => imsafe
+    [12] => safety
+)
+
+POST DATA: Array
+(
+    [driver_id] => 1
+    [vehicle_type] => test
+    [maintenance_type] => Brake Inspection
+    [other_maintenance_type] => 
+    [description] => test
+    [maintenance_date] => 2025-07-26
+    [cost] => 2500
+    [notes] => test
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 1
+    [1] => test
+    [2] => Brake Inspection
+    [3] => test
+    [4] => 2025-07-26
+    [5] => 2500
+    [6] => Pending
+    [7] => test
+    [8] => maintenance_pic_6883a8291dba0.png
+    [9] => maintenance_vid_6883a8291dfb4.mp4
+    [10] => 36
+    [11] => Unknown
+    [12] => dispatch
+)
+
+POST DATA: Array
+(
+    [driver_id] => 6
+    [vehicle_type] => tests
+    [maintenance_type] => Battery Replacement
+    [other_maintenance_type] => 
+    [description] => test
+    [maintenance_date] => 2025-07-30
+    [cost] => 500
+    [notes] => test
+)
+
+SQL: INSERT INTO maintenance (driver_id, vehicle_type, maintenance_type, description, maintenance_date, cost, status, notes, picture, video, created_by, created_by_name, created_by_type) 
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+PARAMS: Array
+(
+    [0] => 6
+    [1] => tests
+    [2] => Battery Replacement
+    [3] => test
+    [4] => 2025-07-30
+    [5] => 500
+    [6] => Pending
+    [7] => test
+    [8] => maintenance_pic_6883a889416cd.png
+    [9] => maintenance_vid_6883a889419d4.mp4
+    [10] => 36
+    [11] => Unknown
+    [12] => dispatch
+)
+

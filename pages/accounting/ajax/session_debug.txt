@@ -1,0 +1,6481 @@
+2025-06-24 17:40:57
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750779612
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:41:02
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750779612
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:44:46
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750779856
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:50:51
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:50:54
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:50:58
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:53:12
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780350
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:54:13
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780410
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:54:52
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780470
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:55:43
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780530
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:57:42
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780650
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 17:57:43
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780650
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:00:27
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780816
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:00:50
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750780837
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:05:34
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750781111
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:05:58
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750781111
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:13:00
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750781550
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:16:23
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750781730
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:26:58
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782390
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:27:22
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782390
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:31:25
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782630
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:32:39
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782757
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:33:17
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782757
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:35:09
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782870
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:35:26
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782870
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:35:36
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782930
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:36:27
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782930
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:36:38
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750782990
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:38:24
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783050
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:38:31
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783110
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:40:31
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:40:39
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:42:39
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783350
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:42:43
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783350
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:44:53
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783470
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:44:58
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783470
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:45:41
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783530
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:45:48
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783530
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:47:50
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750783650
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:53:56
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784017
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:54:10
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784017
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 18:54:15
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784017
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:01:23
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784468
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:01:24
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784468
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:01:33
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784468
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:05:07
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784649
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:08:17
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784893
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:08:44
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784893
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:09:20
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784947
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:09:26
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750784947
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:12:22
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785090
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:12:56
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785150
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:13:00
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785150
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:14:32
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785247
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:14:46
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785277
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:14:52
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785277
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:18:04
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785450
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:18:10
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785450
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:19:38
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785570
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:19:48
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785570
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:22:21
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785690
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:22:26
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785690
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:24:21
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785810
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:24:26
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750785810
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:27:50
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786050
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:27:54
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786050
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:29:17
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786110
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:29:36
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786170
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:29:51
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786170
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:30:56
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:31:09
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750786230
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:55:44
+Array
+(
+    [session_id] => ii4622oi7i483iemh93p8u50ru
+    [session_vars] => Array
+        (
+            [last_activity] => 1750787730
+            [theme] => default
+            [user_id] => 7
+            [user_role] => admin
+            [user_name] => Charmel Villamor
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [driver_id] => 6
+            [driver_name] => kynt Ledenns
+            [user_email] => kynt@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ii4622oi7i483iemh93p8u50ru
+        )
+
+)
+
+
+2025-06-24 19:57:06
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [last_activity] => 1750787790
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-24 19:58:44
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [admin_id] => 1
+            [admin_name] => hernane
+            [user_type] => admin
+            [last_activity] => 1750787910
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-24 21:30:33
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [last_activity] => 1750793430
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:39:43
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750822769
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:42
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:44
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:45
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:46
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:50
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:51
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:46:52
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:47:17
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:47:18
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:47:19
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:47:21
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823189
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:56:57
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823773
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:56:59
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823773
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:57:00
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823773
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 05:59:35
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750823956
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 06:03:52
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750824200
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 06:04:21
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750824200
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 07:20:36
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750828806
+            [driver_id] => 1
+            [driver_name] => dave ledesma
+            [user_email] => dave@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 07:20:37
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750828806
+            [driver_id] => 1
+            [driver_name] => dave ledesma
+            [user_email] => dave@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 07:30:17
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750829416
+            [driver_id] => 1
+            [driver_name] => dave ledesma
+            [user_email] => dave@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 07:50:15
+Array
+(
+    [session_id] => 5pt1uvjl9kduibbasf4s4bsrsg
+    [session_vars] => Array
+        (
+            [theme] => default
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [last_activity] => 1750830560
+            [driver_id] => 1
+            [driver_name] => dave ledesma
+            [user_email] => dave@gmail.com
+            [sidebar_theme] => default
+            [content_theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 5pt1uvjl9kduibbasf4s4bsrsg
+        )
+
+)
+
+
+2025-06-25 15:27:23
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:00:03
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:05:21
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:08:33
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:12:21
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:45:06
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:45:07
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 16:45:13
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 17:02:10
+Array
+(
+    [session_id] => qdkpr4pme5esr6kb92pebhad19
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qdkpr4pme5esr6kb92pebhad19
+        )
+
+)
+
+
+2025-06-25 19:26:03
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:29:32
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:40:48
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:41:00
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:41:48
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:42:25
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:42:31
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-25 19:42:55
+Array
+(
+    [session_id] => qmu5jba4abr4fv9hirr18ke6dh
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => qmu5jba4abr4fv9hirr18ke6dh
+        )
+
+)
+
+
+2025-06-26 14:03:06
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:03:08
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:03:16
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:03:18
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:04:49
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:04:58
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:06:23
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:06:45
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:06:47
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 14:06:47
+Array
+(
+    [session_id] => 22bbr2bflqgr240dnmti14s9ao
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 22bbr2bflqgr240dnmti14s9ao
+        )
+
+)
+
+
+2025-06-26 19:20:57
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:23:21
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:45:27
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:45:35
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:47:17
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:48:01
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:49:28
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:49:58
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:54:47
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:55:48
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=8
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:55:49
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:59:32
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:59:53
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 19:59:55
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=8
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:01:44
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:01:45
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:01:46
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:02:57
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:03:26
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:09:08
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:09:09
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=8
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:15:00
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:16:09
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:16:10
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:16:12
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=8
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:16:13
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:16:14
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:19:38
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:22:48
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:26:22
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:26:48
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:27:29
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 20:28:56
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:15:21
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:16:24
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:19:36
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:17
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:23
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:25
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:26
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:28
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=8
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:24:30
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:25:24
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:27:11
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-26 21:27:21
+Array
+(
+    [session_id] => 18o1l2h1lb02tmau19g175r5sj
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => forest
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => 18o1l2h1lb02tmau19g175r5sj
+        )
+
+)
+
+
+2025-06-27 15:52:32
+Array
+(
+    [session_id] => l2nkpoguhhnhfsjgrg50tpm3pe
+    [session_vars] => Array
+        (
+            [admin_id] => 7
+            [admin_name] => klien gumapac
+            [user_type] => accounting
+            [user_id] => 7
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => l2nkpoguhhnhfsjgrg50tpm3pe
+        )
+
+)
+
+
+2025-06-27 17:54:03
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 17:54:06
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 17:54:21
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 17:54:22
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 17:55:49
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 17:58:42
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:00:15
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:00:17
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:01:23
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:01:24
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:01:24
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:01:27
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:03:28
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => lavender
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:19:06
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:19:13
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=1
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:19:14
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=4
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:19:16
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-06-27 18:22:33
+Array
+(
+    [session_id] => ehaptk2hpuce86os1udu759e3k
+    [session_vars] => Array
+        (
+            [admin_id] => 10
+            [admin_name] => 1
+            [user_type] => accounting
+            [user_id] => 10
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=6
+    [cookies] => Array
+        (
+            [PHPSESSID] => ehaptk2hpuce86os1udu759e3k
+        )
+
+)
+
+
+2025-07-23 20:31:36
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:34:36
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:39:52
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:44:18
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:46:21
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:54:26
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:56:54
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:58:51
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 20:59:52
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:02:45
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:06:17
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:09:15
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:09:59
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:10:11
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:16:42
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-23 21:18:25
+Array
+(
+    [session_id] => oehiju3ivn69q727gvtns60236
+    [session_vars] => Array
+        (
+            [admin_id] => 27
+            [admin_name] => Pat Daniels
+            [user_type] => admin
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [pvisitor] => a7336fce-6cef-4d79-8310-d8ca66ef41ca
+            [PHPSESSID] => oehiju3ivn69q727gvtns60236
+        )
+
+)
+
+
+2025-07-24 18:08:49
+Array
+(
+    [session_id] => 8oeo5g68p1cl0nngj41kuinee8
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel
+            [user_type] => accounting
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => 8oeo5g68p1cl0nngj41kuinee8
+        )
+
+)
+
+
+2025-07-24 18:09:14
+Array
+(
+    [session_id] => 8oeo5g68p1cl0nngj41kuinee8
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel
+            [user_type] => accounting
+            [user_id] => 17
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => 8oeo5g68p1cl0nngj41kuinee8
+        )
+
+)
+
+
+2025-07-31 15:42:03
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 15:44:27
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 15:50:49
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 16:32:35
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 16:37:19
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 16:38:36
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 17:12:16
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 17:18:40
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 17:19:17
+Array
+(
+    [session_id] => 4duoge4cntsmstajffcod3j3eq
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 65
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 4duoge4cntsmstajffcod3j3eq
+        )
+
+)
+
+
+2025-07-31 17:26:18
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 17:28:55
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 17:34:52
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 17:40:29
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 18:18:43
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 18:21:43
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 18:32:39
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 18:33:35
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-07-31 18:34:56
+Array
+(
+    [session_id] => 43o6nnv6bqoj24agv4mt5nau23
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 66
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [PHPSESSID] => 43o6nnv6bqoj24agv4mt5nau23
+        )
+
+)
+
+
+2025-08-06 17:01:22
+Array
+(
+    [session_id] => 0u4jrbdfujlja11qramsjkneis
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 136
+            [theme] => default
+            [last_activity] => 1754499618
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [PHPSESSID] => 0u4jrbdfujlja11qramsjkneis
+        )
+
+)
+
+
+2025-08-06 17:01:49
+Array
+(
+    [session_id] => 0u4jrbdfujlja11qramsjkneis
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 136
+            [theme] => default
+            [last_activity] => 1754499700
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [PHPSESSID] => 0u4jrbdfujlja11qramsjkneis
+        )
+
+)
+
+
+2025-08-07 13:42:30
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754574062
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:12:20
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754574062
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:13:18
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754574062
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:18:21
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576293
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:21:02
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576293
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:22:13
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576293
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:23:47
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576558
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:30:02
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576858
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:31:16
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576858
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 14:32:30
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754576858
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 15:39:04
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754581133
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 15:50:47
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754581841
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-07 15:56:23
+Array
+(
+    [session_id] => gdldn0k8eet1hhktao6fcj44h1
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charmel - Accounting
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 21
+            [theme] => default
+            [last_activity] => 1754582090
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => gdldn0k8eet1hhktao6fcj44h1
+        )
+
+)
+
+
+2025-08-14 20:00:57
+Array
+(
+    [session_id] => hbugc83f24b42bhds8qnnssbl7
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 87
+            [theme] => default
+            [last_activity] => 1755201650
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [PHPSESSID] => hbugc83f24b42bhds8qnnssbl7
+        )
+
+)
+
+
+2025-08-14 20:02:06
+Array
+(
+    [session_id] => hbugc83f24b42bhds8qnnssbl7
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 87
+            [theme] => default
+            [last_activity] => 1755201719
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [PHPSESSID] => hbugc83f24b42bhds8qnnssbl7
+        )
+
+)
+
+
+2025-08-15 14:40:08
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755268781
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:12:15
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270722
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=34
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:15:36
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:16:50
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:17:36
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:18:33
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:20:31
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=39
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-15 15:25:30
+Array
+(
+    [session_id] => okkik1gpi1npsilm4idrdi83i9
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 97
+            [theme] => default
+            [last_activity] => 1755270930
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [__gsas] => ID=ce0233f053ba6775:T=1751067911:RT=1751067911:S=ALNI_MYbLL24HfaSj_K_8YthVo2c8dfl6g
+            [pvisitor] => ccdef51e-3e34-49e6-8e5a-e7c86b6c15ce
+            [PHPSESSID] => okkik1gpi1npsilm4idrdi83i9
+        )
+
+)
+
+
+2025-08-22 17:53:45
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755883797
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=24
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:01:11
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755883797
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=25
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:06:18
+Array
+(
+    [session_id] => td6rtrrnpfrv242es3ua1ml5v4
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 11
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [PHPSESSID] => td6rtrrnpfrv242es3ua1ml5v4
+        )
+
+)
+
+
+2025-08-22 18:07:17
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755883797
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:12:53
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755883797
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=39
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:14:57
+Array
+(
+    [session_id] => td6rtrrnpfrv242es3ua1ml5v4
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 11
+            [theme] => default
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=19
+    [cookies] => Array
+        (
+            [PHPSESSID] => td6rtrrnpfrv242es3ua1ml5v4
+        )
+
+)
+
+
+2025-08-22 18:29:00
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755887193
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:32:34
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755887193
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 18:38:41
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755887193
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=21
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 21:36:16
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755887193
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=23
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+
+2025-08-22 21:42:32
+Array
+(
+    [session_id] => 8n6i621e9fh7ppbqc31nasmu3a
+    [session_vars] => Array
+        (
+            [admin_id] => 17
+            [admin_name] => Charm
+            [user_type] => accounting
+            [user_id] => 17
+            [session_row_id] => 7
+            [theme] => default
+            [last_activity] => 1755887193
+        )
+
+    [request_uri] => /projectasset/pages/accounting/ajax/get_driver_financial_summary.php?driver_id=22
+    [cookies] => Array
+        (
+            [PHPSESSID] => 8n6i621e9fh7ppbqc31nasmu3a
+        )
+
+)
+
+

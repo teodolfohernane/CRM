@@ -1,0 +1,121 @@
+[26-Jul-2025 13:01:54 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:01:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:02:03 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:02:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:02:05 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:02:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:22 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:24 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:30 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:05:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:06:03 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:06:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:08:17 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:08:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:10:09 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:10:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:10:12 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:10:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 19
+[26-Jul-2025 13:13:22 UTC] PHP Warning:  require_once(config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 7
+[26-Jul-2025 13:13:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 7
+[26-Jul-2025 13:14:01 UTC] PHP Warning:  require_once(../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 7
+[26-Jul-2025 13:14:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 7
+[26-Jul-2025 13:16:11 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 13:16:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 13:16:29 UTC] PHP Warning:  require_once(../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/helper/session.php on line 2
+[26-Jul-2025 13:16:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/helper/session.php:2
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(8): require_once()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/helper/session.php on line 2
+[26-Jul-2025 13:18:21 UTC] PHP Warning:  require_once(helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 13:18:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 13:18:47 UTC] PHP Warning:  require_once(helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 13:18:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 8
+[26-Jul-2025 14:28:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:57
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(57): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 57
+[26-Jul-2025 14:29:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:57
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(57): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 57
+[26-Jul-2025 14:31:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:57
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(57): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 57
+[26-Jul-2025 14:33:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:57
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(57): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 57
+[26-Jul-2025 14:33:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:57
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(57): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 57
+[26-Jul-2025 14:34:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:54
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(54): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 54
+[26-Jul-2025 23:42:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:54
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(54): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 54
+[26-Jul-2025 23:45:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_driver_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php:54
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php(54): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/sign-in.php on line 54

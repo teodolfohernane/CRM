@@ -1,0 +1,172 @@
+2025-06-21 05:54:13 - User ID: 68562ce54ba43 (admin) - Action: login - Details: User: admin - IP: ::1
+2025-06-21 05:54:13 - User ID: 68562ce54ba43 (admin) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 05:54:19 - User ID: 68562ce54ba43 (admin) - Action: logout - Details: User: admin - IP: ::1
+2025-06-21 05:54:19 - User ID: 68562ce54ba43 (admin) - Action: logout - Details: User: admin - IP: ::1
+2025-06-21 05:54:43 - User ID: 68562d0300913 (manager) - Action: login - Details: User: manager - IP: ::1
+2025-06-21 05:54:43 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 05:56:30 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 05:57:23 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:30:25 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:30:40 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:30:41 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:30:43 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:30:43 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:31:08 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:31:36 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:46:44 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:46:59 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:47:00 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:47:13 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:47:14 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+2025-06-21 06:48:42 - User ID: 68562d0300913 (manager) - Action: page_access - Details: Safety compliance page - IP: ::1
+[2025-06-22 02:59:16] New driver application submitted: APP-202506-005
+[2025-06-22 03:03:02] New driver application submitted: APP-202506-006
+[2025-06-22 05:00:52] New driver application submitted: APP-202506-007
+[2025-06-22 09:47:56] New driver application submitted: APP-202506-003
+[2025-06-22 10:00:58] Driver application updated: ID 13
+[2025-06-22 12:40:35] New driver application submitted: APP-202506-002
+[2025-06-22 12:41:23] Hiring Management: Interview scheduled for application ID 16 on 2025-06-23 10:00:00
+[2025-06-23 13:52:23] Driver application updated: ID 16
+[2025-06-23 13:52:43] Driver application updated: ID 13
+[2025-06-23 15:31:31] New driver application submitted: APP-202506-004
+[2025-06-23 15:54:40] Driver application updated: ID 13
+[2025-06-23 15:55:17] Hiring Management: Road test scheduled for application ID 16 on 2025-06-24 10:00
+[2025-06-23 16:42:05] Hiring Management: Road test scheduled for application ID 16 on 2025-06-23 10:00
+[2025-06-23 17:26:00] Hiring Management: Road test scheduled for application ID 13 on 2025-06-24 10:00
+[2025-06-23 19:28:53] Hiring Management: Interview scheduled for application ID 23 on 2025-06-24 15:00:00
+[2025-06-24 04:47:44] Hiring Management: Interview completed for application ID 23 with result: Completed
+[2025-06-24 04:48:12] Hiring Management: Road test scheduled for application ID 23 on 2025-06-25 10:00
+[2025-06-24 04:59:54] Driver application updated: ID 13
+[2025-06-24 06:39:38] Driver application updated: ID 23
+[2025-06-24 06:49:48] Driver application updated: ID 23
+[2025-06-24 08:40:30] New driver application submitted: APP-202506-005
+[2025-06-24 08:48:30] Driver application updated: ID 24
+[2025-06-24 09:18:18] Driver application updated: ID 16
+[2025-06-24 10:01:18] Driver application updated: ID 16
+[2025-06-24 12:06:12] Driver application updated: ID 16
+[2025-06-24 12:06:28] Driver application updated: ID 16
+[2025-06-24 12:07:22] Driver application updated: ID 16
+[2025-06-24 12:07:47] Driver application updated: ID 16
+[2025-06-24 12:19:04] Driver application updated: ID 16
+[2025-06-24 12:21:41] Driver application updated: ID 16
+[2025-06-24 12:23:17] Driver application updated: ID 23
+[2025-06-24 12:27:44] Driver application updated: ID 24
+[2025-06-24 12:31:57] New driver application submitted: APP-202506-001
+[2025-06-24 12:33:51] New driver application submitted: APP-202506-002
+[2025-06-24 12:35:26] Hiring Management: Interview scheduled for application ID 26 on 2025-06-25 10:00:00
+[2025-06-24 12:35:48] Hiring Management: Interview completed for application ID 26 with result: Completed
+[2025-06-24 12:36:06] Hiring Management: Road test scheduled for application ID 26 on 2025-06-25 10:00
+[2025-06-24 12:37:46] Driver application updated: ID 26
+[2025-06-24 12:45:54] Driver application updated: ID 26
+[2025-06-24 12:46:04] Driver application updated: ID 26
+[2025-06-24 13:06:13] Hiring Management: Interview scheduled for application ID 25 on 2025-06-25 10:00:00
+[2025-06-24 21:32:57] Hiring Management: Interview completed for application ID 25 with result: Completed
+[2025-06-24 21:33:15] Hiring Management: Road test scheduled for application ID 25 on 2025-06-25 10:00
+[2025-06-24 22:16:25] Driver application updated: ID 25
+[2025-06-26 17:07:50] New driver application submitted: APP-202506-003
+[2025-06-26 17:10:44] New driver application submitted: APP-202506-003
+[2025-06-26 17:13:23] Driver application updated: ID 28
+[2025-06-26 17:50:33] New driver application submitted: APP-202506-004
+[2025-06-26 17:50:54] Driver application updated: ID 29
+[2025-06-26 17:51:58] Driver application updated: ID 29
+[2025-06-26 17:52:20] Driver application updated: ID 29
+[2025-06-26 17:52:38] Driver application updated: ID 29
+[2025-06-26 17:52:54] Driver application updated: ID 29
+[2025-06-26 17:53:12] Driver application updated: ID 29
+[2025-06-26 17:53:33] Driver application updated: ID 29
+[2025-06-26 17:54:56] New driver application submitted: APP-202506-005
+[2025-06-26 17:57:21] New driver application submitted: APP-202506-004
+[2025-06-26 17:57:47] Driver application updated: ID 31
+[2025-06-26 17:58:18] Driver application updated: ID 31
+[2025-06-26 18:03:12] Driver application updated: ID 31
+[2025-06-26 18:05:21] New driver application submitted: APP-202506-005
+[2025-06-26 18:05:45] Driver application updated: ID 32
+[2025-06-26 18:22:09] Driver application updated: ID 32
+[2025-06-26 18:28:00] New driver application submitted: APP-202506-006
+[2025-06-26 18:30:41] Driver application updated: ID 33
+[2025-06-26 18:52:30] New driver application submitted: APP-202506-007
+[2025-06-26 18:55:39] New driver application submitted: APP-202506-008
+[2025-06-26 18:57:45] New driver application submitted: APP-202506-009
+[2025-06-26 18:58:25] Hiring Management: Interview scheduled for application ID 36 on 2025-06-27 01:01:00
+[2025-06-26 19:00:57] Hiring Management: Interview scheduled for application ID 35 on 2025-06-27 01:01:00
+[2025-06-26 19:01:54] Hiring Management: Road test scheduled for application ID 36 on 2025-06-27 01:01
+[2025-06-26 19:08:23] Hiring Management: Interview completed for application ID 35 with result: Pass
+[2025-06-26 19:13:22] Hiring Management: Interview scheduled for application ID 34 on 2025-06-27 01:16:00
+[2025-06-26 19:13:56] Hiring Management: Interview completed for application ID 34 with result: Pass
+[2025-06-26 19:18:22] Driver application updated: ID 36
+[2025-06-26 19:20:20] Hiring Management: Interview scheduled for application ID 33 on 2025-06-27 01:21:00
+[2025-06-26 19:20:46] Hiring Management: Interview completed for application ID 33 with result: Completed
+[2025-06-26 19:26:22] Driver application updated: ID 36
+[2025-06-26 19:40:40] Hiring Management: Road test scheduled for application ID 34 on 2025-06-27 01:42
+[2025-06-26 19:44:21] Hiring Management: Interview scheduled for application ID 32 on 2025-06-27 01:45:00
+[2025-06-26 19:49:02] Hiring Management: Road test scheduled for application ID 33 on 2025-06-28 10:00
+[2025-07-14 16:39:46] New driver application submitted: APP-202507-001
+[2025-07-17 23:23:50] New driver application submitted: APP-202507-002
+[2025-07-17 23:24:46] Driver application updated: ID 38
+[2025-07-18 17:34:00] Driver application updated: ID 38
+[2025-07-18 17:38:38] New driver application submitted: APP-202507-001
+[2025-07-18 18:48:55] New driver application submitted: APP-202507-002
+[2025-07-18 18:53:45] New driver application submitted: APP-202507-001
+[2025-07-18 18:57:36] Driver application updated: ID 41
+[2025-07-18 19:13:25] New driver application submitted: APP-202507-002
+[2025-07-18 19:24:49] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-18 22:02:22] Hiring Management: Interview completed for application ID 42 with result: Completed
+[2025-07-18 22:50:19] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-18 22:52:17] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-18 23:01:14] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-18 23:09:10] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-18 23:29:24] Driver application updated: ID 42
+[2025-07-18 23:35:03] Driver application updated: ID 42
+[2025-07-18 23:37:47] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-18 23:42:51] Driver application updated: ID 42
+[2025-07-18 23:49:14] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-18 23:56:01] Driver application updated: ID 42
+[2025-07-18 23:58:06] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 06:00:00
+[2025-07-19 00:11:35] Driver application updated: ID 42
+[2025-07-19 00:11:49] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 00:17:42] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 06:22
+[2025-07-19 00:21:56] Hiring Management: Road test rescheduled for scheduling ID 6 to 2025-07-19 06:22:00
+[2025-07-19 00:22:10] Hiring Management: Road test rescheduled for scheduling ID 6 to 2025-07-19 06:26
+[2025-07-19 00:32:03] Hiring Management: Road test scheduled for application ID 41 on 2025-07-19 10:00
+[2025-07-19 00:32:35] Driver application updated: ID 41
+[2025-07-19 00:35:51] Driver application updated: ID 41
+[2025-07-19 00:39:31] Driver application updated: ID 42
+[2025-07-19 00:50:52] Driver application updated: ID 42
+[2025-07-19 00:51:06] Driver application updated: ID 42
+[2025-07-19 00:57:50] Driver application updated: ID 42
+[2025-07-19 01:07:38] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:11:41] Driver application updated: ID 42
+[2025-07-19 01:11:55] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:13:28] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 07:17
+[2025-07-19 01:18:19] Driver application updated: ID 42
+[2025-07-19 01:20:48] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:22:40] Driver application updated: ID 42
+[2025-07-19 01:35:56] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:37:58] Driver application updated: ID 42
+[2025-07-19 01:38:16] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:41:56] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:45:36] Driver application updated: ID 42
+[2025-07-19 01:45:47] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:46:39] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:47:06] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:51:23] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-19 01:57:21] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-19 01:57:56] Driver application updated: ID 42
+[2025-07-19 01:59:13] Hiring Management: Interview scheduled for application ID 42 on 2025-07-19 10:00:00
+[2025-07-19 01:59:57] Hiring Management: Road test scheduled for application ID 42 on 2025-07-19 10:00
+[2025-07-19 02:22:30] Driver application updated: ID 42
+[2025-07-21 19:22:26] New driver application submitted: APP-202507-001
+[2025-07-21 19:23:40] New driver application submitted: APP-202507-002
+[2025-07-23 17:29:27] New driver application submitted: APP-202507-003
+[2025-07-23 17:30:10] Hiring Management: Interview scheduled for application ID 45 on 2025-07-23 23:24:00
+[2025-07-23 17:30:55] Hiring Management: Road test scheduled for application ID 45 on 2025-07-23 11:30
+[2025-07-23 17:40:27] Driver application updated: ID 45
+[2025-07-23 17:40:46] Driver application updated: ID 44
+[2025-07-24 20:58:22] New driver application submitted: APP-202507-004
+[2025-07-26 18:12:56] Hiring Management: Interview scheduled for application ID 46 on 2025-07-27 10:00:00
+[2025-07-26 19:00:45] New driver application submitted: APP-202507-001
+[2025-07-26 19:20:17] New driver application submitted: APP-202507-002
+[2025-07-26 19:23:16] Hiring Management: Interview scheduled for application ID 2 on 2025-07-27 10:00:00
+[2025-07-26 19:23:42] Hiring Management: Road test scheduled for application ID 2 on 2025-07-27 10:00
+[2025-07-26 19:25:23] Driver application updated: ID 2
+[2025-07-26 19:26:39] New driver application submitted: APP-202507-003

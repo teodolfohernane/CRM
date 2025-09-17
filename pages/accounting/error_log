@@ -1,0 +1,516 @@
+[01-Jul-2025 03:54:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[01-Jul-2025 03:55:37 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:24:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:25:53 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:26:07 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:27:16 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:28:47 UTC] PHP Warning:  Undefined variable $creator_id in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 89
+[02-Jul-2025 12:28:47 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:29:32 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:33:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:33:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:40:45 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:46:53 UTC] PHP Warning:  Undefined variable $creator_id in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 89
+[02-Jul-2025 12:46:53 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:47:35 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:49:57 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:49:57 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 12:50:16 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 13:02:08 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 13:02:08 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 13:06:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 13:07:18 UTC] PHP Warning:  Undefined variable $creator_id in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 89
+[02-Jul-2025 13:07:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[02-Jul-2025 16:22:52 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 02:58:17 UTC] PHP Parse error:  syntax error, unexpected token "!==", expecting "]" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/process_load.php on line 68
+[09-Jul-2025 11:11:45 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:12:16 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:12:23 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:12:34 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:21:00 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:21:20 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:22:15 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:32:58 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:33:10 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:40:09 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 11:40:23 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 12:54:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 12:56:47 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 12:56:57 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 12:59:42 UTC] PHP Warning:  Undefined variable $creator_id in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 89
+[09-Jul-2025 12:59:42 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:00:58 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:01:07 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:01:15 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:52:13 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:52:31 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:52:36 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 13:52:47 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 16:40:48 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 16:41:32 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 16:56:00 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 16:56:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 17:09:00 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 17:09:11 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 17:13:21 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 17:13:42 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 19:51:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'payroll_id' in 'WHERE' in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php:216
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php(216): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 216
+[09-Jul-2025 19:51:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'payroll_id' in 'WHERE' in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php:216
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php(216): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 216
+[09-Jul-2025 20:10:14 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[09-Jul-2025 20:11:45 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:11:45 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:11:45 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:12:10 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:12:10 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:12:10 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:14:05 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:14:05 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:14:05 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:14:33 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:14:33 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:14:33 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:34:13 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:34:13 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:34:13 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:42:31 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:42:31 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:42:31 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:43:08 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:43:08 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:43:08 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:45:09 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:45:09 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:45:09 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:46:37 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:46:37 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:46:37 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:47:22 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:47:22 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:47:22 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:47:40 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:47:40 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:47:40 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:47:52 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:47:52 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:47:52 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[09-Jul-2025 20:48:07 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[09-Jul-2025 20:48:07 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[09-Jul-2025 20:48:07 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[11-Jul-2025 14:47:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[11-Jul-2025 14:47:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[14-Jul-2025 15:24:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php:132
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php(132): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 132
+[14-Jul-2025 15:24:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php:132
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php(132): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 132
+[14-Jul-2025 15:25:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php:13
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php on line 13
+[14-Jul-2025 15:25:28 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php:132
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php(132): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 132
+[14-Jul-2025 15:25:39 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php:132
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php(132): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 132
+[14-Jul-2025 15:25:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php:13
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php(13): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll-list.php on line 13
+[14-Jul-2025 15:25:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.dept_payroll_deductions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php:132
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php(132): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 132
+[14-Jul-2025 19:57:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblloan_requests' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php:8
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php(8): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php on line 8
+[14-Jul-2025 19:57:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblloan_requests' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php:8
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php(8): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php on line 8
+[14-Jul-2025 19:57:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblloan_requests' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php:8
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php(8): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php on line 8
+[14-Jul-2025 20:01:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblloan_requests' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php:8
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php(8): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/loan_requests.php on line 8
+[15-Jul-2025 18:09:33 UTC] PHP Parse error:  syntax error, unexpected token "??", expecting "]" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/update_load.php on line 41
+[15-Jul-2025 18:09:45 UTC] PHP Parse error:  syntax error, unexpected token "??", expecting "]" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/update_load.php on line 41
+[16-Jul-2025 16:58:53 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 16:59:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 17:00:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 17:01:17 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 17:01:41 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 20:14:13 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 20:50:24 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 20:52:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[16-Jul-2025 21:52:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 21:52:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 21:52:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 21:53:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 22:03:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 22:03:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 22:03:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[16-Jul-2025 22:05:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[17-Jul-2025 13:18:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[17-Jul-2025 14:32:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[17-Jul-2025 14:41:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[17-Jul-2025 15:37:40 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[17-Jul-2025 16:53:36 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[18-Jul-2025 03:18:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 03:20:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 03:20:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 14:29:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 14:32:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 14:41:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[18-Jul-2025 14:44:11 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[18-Jul-2025 14:46:41 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[18-Jul-2025 14:48:19 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[18-Jul-2025 14:49:11 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[18-Jul-2025 14:50:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[19-Jul-2025 04:40:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[20-Jul-2025 11:24:33 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[21-Jul-2025 11:39:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 14:15:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 14:42:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 14:42:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 14:43:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 14:56:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 19:04:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[21-Jul-2025 20:08:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 11:20:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 11:57:38 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[22-Jul-2025 12:39:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 12:42:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 13:04:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 14:26:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 19:25:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[22-Jul-2025 19:25:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 11:48:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 16:05:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 18:51:27 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[23-Jul-2025 18:51:43 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[23-Jul-2025 18:52:07 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[23-Jul-2025 18:52:21 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[23-Jul-2025 19:06:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 19:06:26 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 19:19:58 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 19:20:03 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 19:20:09 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 19:21:34 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 19:57:35 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:26:43 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:26:43 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:26:43 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:31:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 20:39:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 20:40:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[23-Jul-2025 20:40:51 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:40:51 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:40:51 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:40:51 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:45:18 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:45:18 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:45:18 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:45:18 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:46:37 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:46:37 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:46:37 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:46:37 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:52:43 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:52:43 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:52:43 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:52:43 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:54:54 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:54:54 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:54:54 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 20:54:54 UTC] PHP Warning:  array_sum(): Addition is not supported on type string in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 21:09:44 UTC] PHP Warning:  A non-numeric value encountered in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/all_confirmed_loads.php on line 59
+[23-Jul-2025 21:18:02 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[23-Jul-2025 21:37:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[24-Jul-2025 03:17:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[24-Jul-2025 17:54:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[24-Jul-2025 17:54:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[24-Jul-2025 18:01:40 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[24-Jul-2025 18:11:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[25-Jul-2025 00:27:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:16:48 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:17:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:17:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:19:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:21:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[26-Jul-2025 14:21:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:26) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 6
+[28-Jul-2025 07:04:10 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 410
+[28-Jul-2025 10:48:14 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 20
+[28-Jul-2025 10:48:20 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 20
+[28-Jul-2025 10:49:35 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "; ?>" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 43
+[28-Jul-2025 10:49:46 UTC] PHP Parse error:  syntax error, unexpected single-quoted string ";" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 43
+[28-Jul-2025 10:49:47 UTC] PHP Parse error:  syntax error, unexpected single-quoted string ";" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 43
+[28-Jul-2025 10:49:48 UTC] PHP Parse error:  syntax error, unexpected single-quoted string ";" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 43
+[28-Jul-2025 10:50:03 UTC] PHP Parse error:  syntax error, unexpected single-quoted string ";" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 43
+[28-Jul-2025 10:50:04 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "includes/quote_of_the_day.php" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/payroll.php on line 20
+[28-Jul-2025 10:51:59 UTC] PHP Warning:  include(includes/quotes_of_the_day.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:51:59 UTC] PHP Warning:  include(): Failed opening 'includes/quotes_of_the_day.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:52:00 UTC] PHP Warning:  include(includes/quotes_of_the_day.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:52:00 UTC] PHP Warning:  include(): Failed opening 'includes/quotes_of_the_day.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:06 UTC] PHP Warning:  include(includes/quotes_of_the_day.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:06 UTC] PHP Warning:  include(): Failed opening 'includes/quotes_of_the_day.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:29 UTC] PHP Warning:  include(includes/quotes_of_the_day.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:29 UTC] PHP Warning:  include(): Failed opening 'includes/quotes_of_the_day.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:30 UTC] PHP Warning:  include(includes/quotes_of_the_day.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:53:30 UTC] PHP Warning:  include(): Failed opening 'includes/quotes_of_the_day.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dept-payroll.php on line 15
+[28-Jul-2025 10:57:49 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 410
+[28-Jul-2025 10:58:37 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 410
+[28-Jul-2025 10:58:43 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 410
+[28-Jul-2025 10:59:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Jul-2025 11:08:45 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Jul-2025 11:08:49 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Jul-2025 11:09:12 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(components/modals/event_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 344
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 344
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(components/modals/event_user_picker_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 345
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_user_picker_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 345
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(components/modals/event_theme_picker_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 346
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_theme_picker_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 346
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(components/toast/toast.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 349
+[28-Jul-2025 13:23:55 UTC] PHP Warning:  include(): Failed opening 'components/toast/toast.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 349
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(components/modals/event_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 344
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 344
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(components/modals/event_user_picker_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 345
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_user_picker_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 345
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(components/modals/event_theme_picker_modal.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 346
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(): Failed opening 'components/modals/event_theme_picker_modal.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 346
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(components/toast/toast.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 349
+[28-Jul-2025 13:24:16 UTC] PHP Warning:  include(): Failed opening 'components/toast/toast.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/schedule.php on line 349
+[28-Jul-2025 17:02:42 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[28-Jul-2025 17:12:05 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[28-Jul-2025 17:12:08 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[28-Jul-2025 18:15:36 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 15:46:48 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 15:47:23 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:09:33 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:10:13 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:11:37 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:19:21 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:20:06 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:20:35 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:23:47 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:24:39 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 17:24:52 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 18:32:59 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 18:33:14 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[31-Jul-2025 18:38:30 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:38:30 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:38:30 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:39:00 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:39:00 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:39:00 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:39:03 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:39:03 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:39:03 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:41:07 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:41:07 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:41:07 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:41:20 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:41:20 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:41:20 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:42:04 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:42:04 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:42:04 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:42:24 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:42:24 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:42:24 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:43:39 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:43:39 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:43:39 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:47:23 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:47:23 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:47:23 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:48:05 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:48:05 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:48:05 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:48:52 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:48:52 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:48:52 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[31-Jul-2025 18:49:38 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[31-Jul-2025 18:49:38 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[31-Jul-2025 18:49:38 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[01-Aug-2025 14:45:43 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[05-Aug-2025 06:50:11 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[05-Aug-2025 06:51:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[06-Aug-2025 15:24:28 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 412
+[06-Aug-2025 15:31:44 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 15:36:25 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 15:40:24 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 15:40:42 UTC] PHP Warning:  Undefined variable $creator_id in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 89
+[06-Aug-2025 15:40:42 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 16:40:55 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 16:42:57 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 16:43:33 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 16:58:23 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:16:00 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:19:23 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:20:10 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:21:42 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:23:07 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 398
+[06-Aug-2025 17:28:59 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 13:45:51 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 13:46:29 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 14:00:18 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 14:00:51 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 14:02:12 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 14:36:03 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:36:03 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:36:03 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:36:42 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:36:42 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:36:42 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:37:59 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:37:59 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:37:59 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:38:13 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:38:13 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:38:13 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:41:26 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:41:26 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:41:26 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:42:46 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:42:46 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:42:46 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:43:29 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:43:29 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:43:29 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 14:43:45 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 14:43:45 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 14:43:45 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 15:57:16 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 15:57:16 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 15:57:16 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 15:57:33 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[07-Aug-2025 15:57:33 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[07-Aug-2025 15:57:33 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[07-Aug-2025 16:16:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 16:26:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 16:26:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 16:26:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 16:54:15 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 19:45:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 19:45:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 19:45:55 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[07-Aug-2025 19:46:02 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[07-Aug-2025 20:02:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[07-Aug-2025 21:25:17 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 21:25:37 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 21:29:05 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[07-Aug-2025 21:38:39 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[11-Aug-2025 13:10:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 13:11:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 13:13:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 13:53:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 14:17:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 17:37:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[11-Aug-2025 17:48:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 14:48:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 14:52:37 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[12-Aug-2025 15:32:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 17:05:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:14:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:20:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:20:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:23:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:23:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[12-Aug-2025 18:27:14 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[13-Aug-2025 18:35:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[14-Aug-2025 18:31:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[15-Aug-2025 06:11:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[15-Aug-2025 06:13:22 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[15-Aug-2025 11:59:50 UTC] PHP Warning:  Undefined array key "admin_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/messages.php on line 275
+[15-Aug-2025 14:41:31 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[15-Aug-2025 14:41:50 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[15-Aug-2025 14:42:05 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[15-Aug-2025 15:21:13 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[15-Aug-2025 15:26:53 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[15-Aug-2025 15:26:53 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[15-Aug-2025 15:26:53 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[15-Aug-2025 15:27:42 UTC] PHP Warning:  Undefined variable $total_additions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 452
+[15-Aug-2025 15:27:42 UTC] PHP Warning:  Undefined variable $total_deductions in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 456
+[15-Aug-2025 15:27:42 UTC] PHP Warning:  Undefined variable $net_pay in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/edit_payroll.php on line 461
+[15-Aug-2025 16:24:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[15-Aug-2025 18:54:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[18-Aug-2025 10:51:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[18-Aug-2025 18:22:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[18-Aug-2025 18:34:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[18-Aug-2025 19:32:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[19-Aug-2025 03:10:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[19-Aug-2025 03:10:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[19-Aug-2025 03:13:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[19-Aug-2025 12:47:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 13:58:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 14:54:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 17:59:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 20:24:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 20:24:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[20-Aug-2025 20:24:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[21-Aug-2025 02:46:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[21-Aug-2025 03:05:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[22-Aug-2025 08:10:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[22-Aug-2025 08:14:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[22-Aug-2025 17:40:17 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[22-Aug-2025 17:43:26 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[22-Aug-2025 17:43:40 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[22-Aug-2025 18:29:40 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[22-Aug-2025 18:29:40 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[22-Aug-2025 18:29:56 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[24-Aug-2025 08:11:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[24-Aug-2025 12:07:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[24-Aug-2025 13:31:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[24-Aug-2025 17:46:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[25-Aug-2025 06:19:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[25-Aug-2025 16:50:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[26-Aug-2025 03:44:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[26-Aug-2025 13:32:28 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:32:30 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:32:31 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:32:42 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:32:42 UTC] PHP Warning:  Undefined array key "is_repeated_expense" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/driver_expense.php on line 646
+[26-Aug-2025 13:32:58 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:32:58 UTC] PHP Warning:  Undefined array key "is_repeated_expense" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/driver_expense.php on line 646
+[26-Aug-2025 13:32:58 UTC] PHP Warning:  Undefined array key "is_repeated_expense" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/driver_expense.php on line 646
+[26-Aug-2025 13:33:01 UTC] Error in createRepeatedExpensesForCurrentWeek: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_repeated_expense' in 'WHERE'
+[26-Aug-2025 13:33:01 UTC] PHP Warning:  Undefined array key "is_repeated_expense" in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/driver_expense.php on line 646
+[27-Aug-2025 20:19:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[28-Aug-2025 04:42:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10
+[28-Aug-2025 08:05:11 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 08:05:13 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 08:05:14 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 08:35:43 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 08:35:52 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 08:35:58 UTC] PHP Warning:  Undefined variable $balances in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/lease-purchase.php on line 411
+[28-Aug-2025 12:27:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/includes/header.php:27) in /home/xj5w46vvqdmp/public_html/projectasset/pages/accounting/dashboard.php on line 10

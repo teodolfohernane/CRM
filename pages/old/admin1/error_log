@@ -1,0 +1,965 @@
+[14-Jul-2025 13:13:52 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:13:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:13:55 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:13:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:13:57 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:13:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:16 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:20 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:23 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:55 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:57 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:59 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:14:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(../includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(): Failed opening '../includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(../includes/floating_action_button.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(): Failed opening '../includes/floating_action_button.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(../includes/note_notification.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(): Failed opening '../includes/note_notification.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:15:06 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(../includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(): Failed opening '../includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(../includes/floating_action_button.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(): Failed opening '../includes/floating_action_button.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(../includes/note_notification.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(): Failed opening '../includes/note_notification.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:15:19 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:18:15 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:18:15 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:18:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:18:21 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:18:21 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 13:18:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:20:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/includes/sidenav.php on line 5
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(../includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(): Failed opening '../includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(../includes/floating_action_button.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(): Failed opening '../includes/floating_action_button.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(../includes/note_notification.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(): Failed opening '../includes/note_notification.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:21:46 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 13:28:42 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:28:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:28:44 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:28:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:28:46 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:28:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:36:32 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:36:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:36:34 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:36:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:37:00 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 13:37:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:02:41 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:02:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:02:43 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:02:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:05 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:09 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:10 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:10 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:11 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:11 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:45 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:49 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:03:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:04:36 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:04:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:04:51 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:04:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:15:06 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:15:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:16:15 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:16:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:16:20 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:16:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(../includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(): Failed opening '../includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(../includes/floating_action_button.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(): Failed opening '../includes/floating_action_button.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(../includes/note_notification.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(): Failed opening '../includes/note_notification.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 14:17:29 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(../includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(): Failed opening '../includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(../includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(): Failed opening '../includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(../includes/floating_action_button.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(): Failed opening '../includes/floating_action_button.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 87
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(../includes/note_notification.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(): Failed opening '../includes/note_notification.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 88
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(../includes/header.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 14:18:09 UTC] PHP Warning:  include(): Failed opening '../includes/header.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 91
+[14-Jul-2025 14:18:59 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:18:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:19:56 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:19:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:19:57 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:19:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:14 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:16 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:17 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:18 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:21 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:20:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:21:41 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:21:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:36:35 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:36:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:36:52 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:36:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:55:59 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:55:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 3
+[14-Jul-2025 14:56:31 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:56:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:56:34 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:56:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:56:49 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:56:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 14:59:40 UTC] PHP Warning:  include(admin/includes/header_includes.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:59:40 UTC] PHP Warning:  include(): Failed opening 'admin/includes/header_includes.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 14:59:40 UTC] PHP Warning:  include(admin/includes/sidenav.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:59:40 UTC] PHP Warning:  include(): Failed opening 'admin/includes/sidenav.php' for inclusion (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 86
+[14-Jul-2025 14:59:40 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/floating_action_button.php on line 8
+[14-Jul-2025 14:59:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/floating_action_button.php:8
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(87): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/floating_action_button.php on line 8
+[14-Jul-2025 15:01:57 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:01:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:03:31 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:03:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:05:26 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:05:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:24:13 UTC] PHP Warning:  require_once(/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:24:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/xj5w46vvqdmp/public_html/projectasset/pages/admin../../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:3
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 3
+[14-Jul-2025 15:55:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 15:55:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:12:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:12:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:13:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:13:13 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:17:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:17:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:17:25 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:17:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:41:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:41:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:41:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:45:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:45:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:45:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:45:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:48:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:48:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:50:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:50:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:50:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:50:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:50:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function error_reportinh() in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 2
+[14-Jul-2025 16:51:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:53:51 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:54:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:54:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:54:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:55:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:55:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 16:58:19 UTC] PHP Warning:  Undefined variable $conn in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 16
+[14-Jul-2025 16:58:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 16
+[14-Jul-2025 17:00:45 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:00:51 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:01:31 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:01:32 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:01:32 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:01 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:02 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:02 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:03 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:03 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:11 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:02:48 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "include_DIR_" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php:81
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php on line 81
+[14-Jul-2025 17:03:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:05:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(80): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:06:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard_view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:08:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(80): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:10:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:10:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:10:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:14:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:15:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(86): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:18:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblsystem_settings' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php:5
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php(5): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(92): include('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 5
+[14-Jul-2025 17:21:36 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 17:21:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 17:28:18 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 17:28:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 17:34:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php:14
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(14): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(19): getCurrentAdmin()
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php on line 14
+[14-Jul-2025 17:34:35 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php:14
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(14): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(19): getCurrentAdmin()
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php on line 14
+[14-Jul-2025 17:41:31 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.schedules' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php:22
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php(22): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php on line 22
+[14-Jul-2025 17:49:14 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 17:49:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/all_announcements.php on line 3
+[14-Jul-2025 18:09:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php:14
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(14): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(19): getCurrentAdmin()
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php on line 14
+[14-Jul-2025 18:09:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'profile_photo' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php:14
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(14): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php(19): getCurrentAdmin()
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/account_settings.view.php on line 14
+[14-Jul-2025 18:19:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.schedules' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php:22
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php(22): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php on line 22
+[14-Jul-2025 18:24:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.schedules' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php:22
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php(22): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/scheduling.view.php on line 22
+[14-Jul-2025 18:30:01 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[14-Jul-2025 18:30:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[14-Jul-2025 18:32:41 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:32:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:32:47 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:32:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:32:56 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:32:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:34:06 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:34:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:34:26 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[14-Jul-2025 18:34:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 00:38:16 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 00:38:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 01:53:41 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 01:53:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 13:25:50 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 13:25:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[15-Jul-2025 18:03:20 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:03:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:08 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:10 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:14 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:17 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 18:56:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:30 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:33 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:34 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:49 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[15-Jul-2025 22:14:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:16 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:19 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:20 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:21 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:36 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 21:54:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 22:06:41 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 22:06:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 22:06:44 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[16-Jul-2025 22:06:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[17-Jul-2025 15:14:52 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[17-Jul-2025 15:14:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:11:11 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:11:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:11:16 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:11:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:44:48 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:44:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:09 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:12 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:15 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:19 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 14:45:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 17:47:27 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 17:47:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 20:32:29 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 20:32:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 20:32:31 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 20:32:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 21:19:52 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[18-Jul-2025 21:19:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[21-Jul-2025 16:33:29 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[21-Jul-2025 16:33:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:19:50 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:19:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:20:45 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:20:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:00 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:07 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:35 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:35 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:38 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:42 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:21:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:24:36 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:24:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:38:44 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:38:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:54:02 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 03:54:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 04:15:02 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 04:15:02 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 04:29:38 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[24-Jul-2025 04:29:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[25-Jul-2025 18:40:44 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[25-Jul-2025 18:40:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[25-Jul-2025 18:41:03 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[25-Jul-2025 18:41:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 3
+[26-Jul-2025 12:30:28 UTC] PHP Warning:  require_once(../config/db_connect.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3
+[26-Jul-2025 12:30:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/db_connect.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver_logs.view.php on line 3

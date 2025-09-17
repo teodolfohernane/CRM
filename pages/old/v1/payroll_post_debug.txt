@@ -1,0 +1,3918 @@
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 15
+                    [amount] => 20.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 20000.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 14
+                    [amount] => 50.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [loan_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 15
+                    [amount] => 100.00
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 16
+                    [amount] => 10.00
+                )
+
+        )
+
+    [addition_desc] => Array
+        (
+            [0] => 1
+        )
+
+    [addition_amount] => Array
+        (
+            [0] => 1
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [manual_deduction_desc] => Array
+        (
+            [0] => 1
+        )
+
+    [manual_deduction_amount] => Array
+        (
+            [0] => 111
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12323.00
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 17
+                    [amount] => 10.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [addition_desc] => Array
+        (
+            [0] => ad
+        )
+
+    [addition_amount] => Array
+        (
+            [0] => 123
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [manual_deduction_desc] => Array
+        (
+            [0] => de
+        )
+
+    [manual_deduction_amount] => Array
+        (
+            [0] => 123
+        )
+
+    [action] => add
+)
+Array
+(
+    [action] => edit
+    [payroll_id] => 1
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [auto_deductions] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => 500
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [amount] => 250
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [amount] => 112.5
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [amount] => 7
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [amount] => 
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [amount] => 
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [amount] => 0
+                    [description] => Insurance
+                )
+
+        )
+
+    [manual_deductions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 1
+                    [amount] => 100
+                )
+
+        )
+
+)
+Array
+(
+    [action] => edit
+    [payroll_id] => 1
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => hernane@assetcorp.com
+    [contract_gross] => 10000.00
+    [description] => 
+    [auto_deductions] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => 500
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [amount] => 250
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [amount] => 112.5
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [amount] => 7
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [amount] => 
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [amount] => 
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [amount] => 0
+                    [description] => Insurance
+                )
+
+        )
+
+)
+Array
+(
+    [action] => add
+    [driver_id] => 1
+    [settlement_week] => 2025-06-27
+    [email] => 
+    [contract_gross] => 3123.00
+    [description] => 123
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 
+                    [amount] => 
+                )
+
+        )
+
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [amount] => 500.00
+                    [type] => auto
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [include] => on
+                    [amount] => 250.00
+                    [type] => auto
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [include] => on
+                    [amount] => 112.50
+                    [type] => auto
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [include] => on
+                    [amount] => 7.00
+                    [type] => auto
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [include] => on
+                    [amount] => 0
+                    [other_amount] => 
+                    [type] => auto
+                    [description] => Insurance
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 21313.00
+    [description] => 
+    [addition_desc] => Array
+        (
+            [0] => 123
+        )
+
+    [addition_amount] => Array
+        (
+            [0] => 123
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 123
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [manual_deduction_desc] => Array
+        (
+            [0] => 123
+        )
+
+    [manual_deduction_amount] => Array
+        (
+            [0] => 123
+        )
+
+    [action] => add
+)
+Array
+(
+    [action] => add
+    [driver_id] => 6
+    [settlement_week] => 2025-06-27
+    [email] => 
+    [contract_gross] => 13213.00
+    [description] => 
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 11
+                    [amount] => 111
+                )
+
+        )
+
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [amount] => 500.00
+                    [type] => auto
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [include] => on
+                    [amount] => 250.00
+                    [type] => auto
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [include] => on
+                    [amount] => 112.50
+                    [type] => auto
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [include] => on
+                    [amount] => 7.00
+                    [type] => auto
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [include] => on
+                    [amount] => 0
+                    [other_amount] => 
+                    [type] => auto
+                    [description] => Insurance
+                )
+
+            [8] => Array
+                (
+                    [include] => on
+                    [description] => 11
+                    [amount] => 111
+                    [type] => manual
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 31231.00
+    [description] => 
+    [addition_desc] => Array
+        (
+            [0] => 1231
+        )
+
+    [addition_amount] => Array
+        (
+            [0] => 312
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [manual_deduction_desc] => Array
+        (
+            [0] => 123
+        )
+
+    [manual_deduction_amount] => Array
+        (
+            [0] => 123
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 31231.00
+    [description] => XZASDDA
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 11000.00
+    [description] => asdas
+    [loan_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 26
+                    [amount] => 50.00
+                )
+
+        )
+
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 24
+                    [amount] => 1477.00
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 16
+                    [amount] => 2.00
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 18
+                    [amount] => 25.00
+                )
+
+        )
+
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => new
+                    [amount] => 111
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => no
+    [deduction_insurance_other] => 
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.59
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [6] => Array
+                (
+                    [description] => new
+                    [amount] => 111
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => yes
+    [deduction_insurance_other] => 
+    [action] => add
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.59
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+)
+Array
+(
+    [action] => add
+    [driver_id] => 1
+    [settlement_week] => 2025-06-27
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 
+                    [amount] => 
+                )
+
+        )
+
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [amount] => 500.00
+                    [type] => auto
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [include] => on
+                    [amount] => 250.00
+                    [type] => auto
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [include] => on
+                    [amount] => 112.50
+                    [type] => auto
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [include] => on
+                    [amount] => 7.00
+                    [type] => auto
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [include] => on
+                    [amount] => 375
+                    [other_amount] => 
+                    [type] => auto
+                    [description] => Insurance
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4567.00
+    [description] => 
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => yes
+    [deduction_insurance_other] => 
+    [action] => add
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.59
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 12354.00
+    [description] => 
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deduction_insurance_type] => yes
+    [deduction_insurance_other] => 
+    [action] => add
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.59
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 3453.00
+    [description] => 
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.59
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.59
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 2025-06-27
+    [email] => Klien@gmail.com
+    [contract_gross] => 20000.00
+    [description] => 123
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 2000.00
+    [deduction_dispatch] => 1000.00
+    [deduction_factoring] => 450.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 2000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 1000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 450
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 2025-06-19
+    [email] => 123@gmail.com
+    [contract_gross] => 45654.00
+    [description] => fsdfasd
+    [deduction_authority] => 123
+    [deduction_dispatch] => 234
+    [deduction_factoring] => 12
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 234
+    [deduction_advances] => 234
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 123
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 12
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 234
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4387801.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 438780.234324
+    [deduction_dispatch] => 219390.234234
+    [deduction_factoring] => 98725.52
+    [deduction_factoring_fee] => 7.24
+    [deduction_fuel] => 324324.23432
+    [deduction_advances] => 2343242.34234
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 438780.234324
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 219390.234234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 98725.52
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7.24
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 324324.23432
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 2343242.34234
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4387801.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 438780.234324
+    [deduction_dispatch] => 219390.234234
+    [deduction_factoring] => 98725.52
+    [deduction_factoring_fee] => 7.24
+    [deduction_fuel] => 324324.23432
+    [deduction_advances] => 2343242.34234
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 438780.234324
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 219390.234234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 98725.52
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7.24
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 324324.23432
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 2343242.34234
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4387801.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 438780.234324
+    [deduction_dispatch] => 219390.234234
+    [deduction_factoring] => 98725.52
+    [deduction_factoring_fee] => 7.24
+    [deduction_fuel] => 324324.23432
+    [deduction_advances] => 2343242.34234
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 438780.234324
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 219390.234234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 98725.52
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7.24
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 324324.23432
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 2343242.34234
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4387801.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 2342.43234
+    [deduction_dispatch] => 234.4535
+    [deduction_factoring] => 234.4564
+    [deduction_factoring_fee] => 321.234
+    [deduction_fuel] => 32423.123
+    [deduction_advances] => 234.324
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 2342.43234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 234.4535
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 234.4564
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 321.234
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 32423.123
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 234.324
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 6
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4387801.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [toll_id] => 25
+                    [amount] => 100.00
+                )
+
+        )
+
+    [deduction_authority] => 438780.10
+    [deduction_dispatch] => 219390.05
+    [deduction_factoring] => 98725.52
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 50
+    [deduction_advances] => 150
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 438780.1
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 219390.05
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 98725.52
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 50
+                    [type] => auto
+                    [include] => on
+                )
+
+            [5] => Array
+                (
+                    [description] => Advances
+                    [amount] => 150
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 5000.00
+    [description] => 
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 50
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 50.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 50
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => TVC
+                    [amount] => 100
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 1500.00
+    [deduction_dispatch] => 500.00
+    [deduction_factoring] => 225.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 50
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 50
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 2025-06-28
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 1000.00
+    [deduction_dispatch] => 500.00
+    [deduction_factoring] => 225.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 1000.00
+    [deduction_dispatch] => 500.00
+    [deduction_factoring] => 225.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 1000.00
+    [deduction_dispatch] => 500.00
+    [deduction_factoring] => 225.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 1
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 10000.00
+    [description] => 
+    [deduction_authority] => 1000.00
+    [deduction_dispatch] => 500.00
+    [deduction_factoring] => 225.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1000
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [action] => add
+    [driver_id] => 6
+    [settlement_week] => 2025-07-04
+    [email] => 
+    [contract_gross] => 44345.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => 100
+                    [toll_id] => 25
+                    [type] => toll
+                )
+
+        )
+
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 
+                    [amount] => 
+                )
+
+        )
+
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [amount] => 4434.50
+                    [type] => auto
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [include] => on
+                    [amount] => 2217.25
+                    [type] => auto
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [include] => on
+                    [amount] => 997.76
+                    [type] => auto
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [include] => on
+                    [amount] => 7.00
+                    [type] => auto
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [include] => on
+                    [amount] => 0
+                    [other_amount] => 
+                    [type] => auto
+                    [description] => Insurance
+                )
+
+        )
+
+)
+Array
+(
+    [action] => add
+    [driver_id] => 6
+    [settlement_week] => 2025-07-04
+    [email] => 
+    [contract_gross] => 4353456.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [amount] => 100
+                    [toll_id] => 25
+                    [type] => toll
+                )
+
+        )
+
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => 
+                    [amount] => 
+                )
+
+        )
+
+    [deductions] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [amount] => 435345.60
+                    [type] => auto
+                    [description] => Authority (10%)
+                )
+
+            [1] => Array
+                (
+                    [include] => on
+                    [amount] => 217672.80
+                    [type] => auto
+                    [description] => Dispatch (5%)
+                )
+
+            [2] => Array
+                (
+                    [include] => on
+                    [amount] => 97952.76
+                    [type] => auto
+                    [description] => Factoring Deduction (2.25%)
+                )
+
+            [3] => Array
+                (
+                    [include] => on
+                    [amount] => 7.00
+                    [type] => auto
+                    [description] => Factoring Fee ($7)
+                )
+
+            [4] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Fuel
+                )
+
+            [5] => Array
+                (
+                    [include] => on
+                    [amount] => 
+                    [type] => auto
+                    [description] => Advances
+                )
+
+            [6] => Array
+                (
+                    [include] => on
+                    [amount] => 0
+                    [other_amount] => 
+                    [type] => auto
+                    [description] => Insurance
+                )
+
+        )
+
+)
+Array
+(
+    [driver_id] => 19
+    [settlement_week] => 2025-06-27
+    [email] => 
+    [contract_gross] => 5000.00
+    [description] => test
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 500
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Misc
+                    [amount] => 700
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 22
+    [settlement_week] => 2025-07-04
+    [email] => 
+    [contract_gross] => 2250.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 29
+                    [amount] => 20.95
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 17
+                    [amount] => 250.00
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 19
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 225.00
+    [deduction_dispatch] => 112.50
+    [deduction_factoring] => 50.63
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 948.80
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 112.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 50.63
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 948.8
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 23
+    [settlement_week] => 2025-07-04
+    [email] => 
+    [contract_gross] => 6000.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 26
+                    [amount] => 10.16
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 18
+                    [amount] => 162.50
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 20
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 600.00
+    [deduction_dispatch] => 300.00
+    [deduction_factoring] => 135.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1611.50
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 600
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 300
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 135
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1611.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 19
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 4500.00
+    [description] => HI test. testing
+    [deduction_authority] => 450.00
+    [deduction_dispatch] => 225.00
+    [deduction_factoring] => 101.25
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1200
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 450
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 225
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 101.25
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1200
+                    [type] => auto
+                    [include] => on
+                )
+
+            [8] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 100
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 22
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 3345.00
+    [description] => 
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 19
+                    [amount] => 250.00
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 21
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 334.50
+    [deduction_dispatch] => 167.25
+    [deduction_factoring] => 75.26
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 846.46
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 334.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 167.25
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 75.26
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 846.46
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 23
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 800.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 30
+                    [amount] => 10.16
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 20
+                    [amount] => 162.50
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 22
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 80.00
+    [deduction_dispatch] => 40.00
+    [deduction_factoring] => 18.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 519.66
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 80
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 40
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 18
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 519.66
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 21
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 8511.00
+    [description] => 
+    [loan_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 28
+                    [amount] => 702.15
+                )
+
+        )
+
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 31
+                    [amount] => 37.40
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 23
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 851.10
+    [deduction_dispatch] => 425.55
+    [deduction_factoring] => 191.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1709.65
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 851.1
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 425.55
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 191.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1709.65
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 34
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 4800.00
+    [description] => Hi Johnnie and Ben,
+
+Please see the settlement for 07-11. The total after deductions is $2824.08. Please expect to see an individual gross amount reflected on your respective statements.
+
+Let us know if you have any questions or need further clarification.
+
+- Accounting Department
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 32
+                    [amount] => 55.12
+                )
+
+        )
+
+    [deduction_authority] => 480.00
+    [deduction_dispatch] => 240.00
+    [deduction_factoring] => 108.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1085.80
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 480
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 240
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 108
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1085.8
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 24
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 1412.04
+    [description] => 
+    [deduction_authority] => 
+    [deduction_dispatch] => 
+    [deduction_factoring] => 
+    [deduction_factoring_fee] => 
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [8] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 25
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 1412.04
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 24
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 
+    [deduction_dispatch] => 
+    [deduction_factoring] => 
+    [deduction_factoring_fee] => 
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [8] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 21
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 8511.00
+    [description] => 
+    [loan_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 29
+                    [amount] => 702.15
+                )
+
+        )
+
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 34
+                    [amount] => 37.40
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 25
+                    [amount] => 500.00
+                )
+
+        )
+
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Additional Loads
+                    [amount] => 3558.25
+                )
+
+        )
+
+    [deduction_authority] => 851.10
+    [deduction_dispatch] => 425.55
+    [deduction_factoring] => 191.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1709.65
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 851.1
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 425.55
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 191.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1709.65
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [10] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 239.37
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 22
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 3345.00
+    [description] => 
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 21
+                    [amount] => 100.00
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 26
+                    [amount] => 500.00
+                )
+
+        )
+
+    [additions] => Array
+        (
+            [0] => Array
+                (
+                    [description] => Safety Bonus
+                    [amount] => 100
+                )
+
+        )
+
+    [deduction_authority] => 334.50
+    [deduction_dispatch] => 167.25
+    [deduction_factoring] => 75.26
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 846.46
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 334.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 167.25
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 75.26
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 846.46
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [10] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 188.49
+                    [type] => manual
+                )
+
+            [11] => Array
+                (
+                    [description] => Deficit
+                    [amount] => 186.50
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 23
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 800.00
+    [description] => 
+    [loan_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 30
+                    [amount] => 688.64
+                )
+
+        )
+
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 35
+                    [amount] => 10.16
+                )
+
+        )
+
+    [rental_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 22
+                    [amount] => 162.50
+                )
+
+        )
+
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 27
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 80.00
+    [deduction_dispatch] => 40.00
+    [deduction_factoring] => 18.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 519.66
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 80
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 40
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 18
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 519.66
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 34
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 4800.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 33
+                    [amount] => 55.12
+                )
+
+        )
+
+    [deduction_authority] => 480.00
+    [deduction_dispatch] => 240.00
+    [deduction_factoring] => 108.00
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 1085.80
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 480
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 240
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 108
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 1085.8
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 24
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 1412.04
+    [description] => 
+    [deduction_authority] => 0.00
+    [deduction_dispatch] => 0.00
+    [deduction_factoring] => 0.00
+    [deduction_factoring_fee] => 0
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [1] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 239.37
+                    [type] => manual
+                )
+
+            [8] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [9] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 239.37
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 25
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 1412.04
+    [description] => 
+    [lease_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [payment_id] => 28
+                    [amount] => 500.00
+                )
+
+        )
+
+    [deduction_authority] => 0.00
+    [deduction_dispatch] => 0.00
+    [deduction_factoring] => 0.00
+    [deduction_factoring_fee] => 0
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [1] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 239.37
+                    [type] => manual
+                )
+
+            [8] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 64.33
+                    [type] => manual
+                )
+
+            [9] => Array
+                (
+                    [description] => IFTA
+                    [amount] => 239.37
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 19
+    [settlement_week] => 
+    [email] => 
+    [contract_gross] => 11000.00
+    [description] => 
+    [deduction_authority] => 1100.00
+    [deduction_dispatch] => 550.00
+    [deduction_factoring] => 247.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 0
+                    [include] => off
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 1100
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 550
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 247.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+        )
+
+    [action] => add
+)
+Array
+(
+    [driver_id] => 19
+    [settlement_week] => 2025-07-11
+    [email] => 
+    [contract_gross] => 5000.00
+    [description] => 
+    [toll_payments] => Array
+        (
+            [0] => Array
+                (
+                    [include] => on
+                    [toll_id] => 36
+                    [amount] => 20.00
+                )
+
+        )
+
+    [deduction_authority] => 500.00
+    [deduction_dispatch] => 250.00
+    [deduction_factoring] => 112.50
+    [deduction_factoring_fee] => 7.00
+    [deduction_fuel] => 500
+    [deduction_advances] => 
+    [deductions] => Array
+        (
+            [6] => Array
+                (
+                    [description] => Insurance
+                    [type] => auto
+                    [amount] => 375.00
+                    [include] => on
+                )
+
+            [0] => Array
+                (
+                    [description] => Authority (10%)
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [1] => Array
+                (
+                    [description] => Dispatch (5%)
+                    [amount] => 250
+                    [type] => auto
+                    [include] => on
+                )
+
+            [2] => Array
+                (
+                    [description] => Factoring Deduction (2.25%)
+                    [amount] => 112.5
+                    [type] => auto
+                    [include] => on
+                )
+
+            [3] => Array
+                (
+                    [description] => Factoring Fee ($7)
+                    [amount] => 7
+                    [type] => auto
+                    [include] => on
+                )
+
+            [4] => Array
+                (
+                    [description] => Fuel
+                    [amount] => 500
+                    [type] => auto
+                    [include] => on
+                )
+
+            [9] => Array
+                (
+                    [description] => Occupational Insurance
+                    [amount] => 100
+                    [type] => manual
+                )
+
+        )
+
+    [action] => add
+)

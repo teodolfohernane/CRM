@@ -1,0 +1,383 @@
+[26-Jul-2025 12:40:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_system_theme' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php:7
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php(7): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(5): require_once('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php on line 7
+[26-Jul-2025 12:40:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_system_theme' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php:7
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php(7): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(5): require_once('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php on line 7
+[26-Jul-2025 12:40:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_system_theme' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php:7
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php(7): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(5): require_once('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php on line 7
+[26-Jul-2025 12:41:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_system_theme' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php:7
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php(7): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(8): require_once('/home/xj5w46vvq...')
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/theme.php on line 7
+[26-Jul-2025 12:47:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/user_access.php:22
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/user_access.php(22): PDOStatement->execute()
+#1 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/dashboard.view.php(13): has_access()
+#2 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/helper/user_access.php on line 22
+[26-Jul-2025 13:24:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'role_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php:33
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(33): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php on line 33
+[26-Jul-2025 13:28:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'role_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php:33
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(33): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php on line 33
+[26-Jul-2025 13:31:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'role_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php:33
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(33): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php on line 33
+[26-Jul-2025 13:32:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'role_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php:37
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(37): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php on line 37
+[26-Jul-2025 13:34:41 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'company' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php:37
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php(37): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/users.view.php on line 37
+[26-Jul-2025 13:41:24 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tblbrokers' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/brokerage.view.php:22
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/brokerage.view.php(22): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/brokerage.view.php on line 22
+[26-Jul-2025 14:30:12 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[26-Jul-2025 14:30:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[27-Jul-2025 04:00:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[28-Jul-2025 06:39:17 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.tbl_user_logs' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/user_logs.view.php:62
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/user_logs.view.php(62): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/user_logs.view.php on line 62
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[28-Jul-2025 06:44:34 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[28-Jul-2025 07:52:25 UTC] PHP Parse error:  syntax error, unexpected variable "$user_id" in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/includes/sidenav.php on line 20
+[28-Jul-2025 14:11:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'violation_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php:44
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php(44): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 44
+[28-Jul-2025 14:11:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'violation_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php:44
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php(44): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 44
+[28-Jul-2025 14:11:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'violation_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php:44
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php(44): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 44
+[28-Jul-2025 14:14:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'violation_type' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php:47
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php(47): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 47
+[28-Jul-2025 14:17:31 UTC] PHP Warning:  Undefined variable $violations in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 58
+[28-Jul-2025 14:17:31 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 58
+[28-Jul-2025 14:18:32 UTC] PHP Warning:  Undefined variable $violations in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 58
+[28-Jul-2025 14:18:32 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/driver.view.php on line 58
+[28-Jul-2025 16:05:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.inspector_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php:24
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php(24): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php on line 24
+[28-Jul-2025 16:14:54 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 16:14:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 17:24:21 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 17:24:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 39
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 41
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Undefined variable $a in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[28-Jul-2025 18:36:50 UTC] PHP Warning:  Trying to access array offset on null in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/modals/add_announcement_modal.php on line 43
+[28-Jul-2025 18:41:30 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'dpt.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:74
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(74): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 74
+[28-Jul-2025 18:42:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'dpt.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:74
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(74): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 74
+[28-Jul-2025 18:43:24 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:30 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:33 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:35 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:43:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 18:44:32 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'dpt.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:74
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(74): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 74
+[28-Jul-2025 18:46:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'dpt.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:77
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(77): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 77
+[28-Jul-2025 18:50:06 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tr.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:111
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(111): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 111
+[28-Jul-2025 18:52:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 's.created_by' in 'SELECT' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php:133
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php(133): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/accounting_overview.view.php on line 133
+[28-Jul-2025 18:52:42 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[28-Jul-2025 18:52:42 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[28-Jul-2025 18:53:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.drivers' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php:42
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php(42): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 42
+[28-Jul-2025 18:54:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.drivers' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php:46
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php(46): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 46
+[28-Jul-2025 18:58:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.driver_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php:51
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php(51): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 51
+[28-Jul-2025 19:00:38 UTC] PHP Warning:  Undefined variable $inspections in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 881
+[28-Jul-2025 19:00:38 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 881
+[28-Jul-2025 19:00:46 UTC] PHP Warning:  Undefined variable $inspections in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 881
+[28-Jul-2025 19:00:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 881
+[28-Jul-2025 19:04:07 UTC] PHP Warning:  Undefined variable $inspections in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[28-Jul-2025 19:04:07 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[28-Jul-2025 19:05:07 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 19:05:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 20:27:38 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 20:27:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 20:36:26 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[28-Jul-2025 20:36:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[29-Jul-2025 13:19:38 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[29-Jul-2025 13:19:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[29-Jul-2025 13:20:21 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.inspector_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php:24
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php(24): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php on line 24
+[29-Jul-2025 13:37:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[29-Jul-2025 13:37:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[29-Jul-2025 22:32:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.inspector_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php:24
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php(24): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php on line 24
+[29-Jul-2025 22:33:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.inspector_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php:24
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php(24): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php on line 24
+[29-Jul-2025 22:33:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'i.inspector_id' in 'ON' in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php:24
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php(24): PDO->query()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_users.view.php on line 24
+[30-Jul-2025 11:27:22 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:27:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:27:26 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:27:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:15 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:22 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:25 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:25 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 11:42:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 12:19:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[30-Jul-2025 12:19:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[30-Jul-2025 13:02:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[30-Jul-2025 13:02:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[30-Jul-2025 16:04:35 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 16:04:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 16:04:41 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 16:04:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 16:04:44 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[30-Jul-2025 16:04:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:42 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:46 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:49 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:49 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:50 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 13:13:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 14:44:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 14:44:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 14:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 14:50:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:06:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:06:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:08:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:08:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:45:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 15:45:17 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[31-Jul-2025 16:09:16 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 16:09:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 16:42:41 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 16:42:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 18:47:11 UTC] PHP Warning:  Undefined variable $inspections in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[31-Jul-2025 18:47:11 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[31-Jul-2025 21:55:12 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[31-Jul-2025 21:55:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[01-Aug-2025 14:12:15 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[01-Aug-2025 14:12:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[01-Aug-2025 15:00:06 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[01-Aug-2025 15:00:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[01-Aug-2025 23:22:30 UTC] PHP Warning:  Undefined variable $inspections in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[01-Aug-2025 23:22:30 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/safety_admin_overview.view.php on line 880
+[01-Aug-2025 23:23:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[01-Aug-2025 23:23:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/components/tabs/accounting/department_payroll.php on line 28
+[03-Aug-2025 16:58:47 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[03-Aug-2025 16:58:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[04-Aug-2025 09:12:20 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[04-Aug-2025 09:12:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 06:52:13 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 06:52:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 18:39:08 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 18:39:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 18:40:14 UTC] PHP Warning:  require_once(../helper/session.php): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20
+[05-Aug-2025 18:40:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../helper/session.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/sign-in.php on line 20

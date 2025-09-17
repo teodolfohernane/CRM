@@ -1,0 +1,161 @@
+/* Theme-wide customizations for consistent look */
+
+:root {
+  --theme-radius: 18px;
+  --theme-shadow: 0 2px 12px 0 rgba(80,80,120,0.08);
+  --theme-shadow-hover: 0 6px 24px 0 rgba(106,90,249,0.13);
+  --theme-primary: #6a5af9;
+  --theme-secondary: #764ba2;
+  --theme-bg-light: #f8f9fa;
+  --theme-bg-dark: #232136;
+}
+
+/* Sidebar (Bootstrap-native) */
+.sidebar, .offcanvas.bg-dark {
+  background: var(--theme-bg-dark) !important;
+  border-radius: 0;
+  box-shadow: var(--theme-shadow);
+}
+.sidebar h3, .offcanvas-title {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Sidebar section headings */
+.sidebar .nav .text-uppercase,
+.offcanvas .nav .text-uppercase {
+  color: #bcbcd1 !important;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  font-size: 0.82rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.1rem;
+}
+
+/* Sidebar nav link active highlight */
+.sidebar .nav-link.active, .offcanvas .nav-link.active {
+  background: linear-gradient(90deg, var(--theme-primary) 0%, var(--theme-secondary) 100%) !important;
+  color: #fff !important;
+  border-left: 4px solid #fff;
+  box-shadow: 0 2px 8px 0 rgba(106,90,249,0.08);
+}
+
+/* Sidebar nav link hover */
+.sidebar .nav-link:hover, .offcanvas .nav-link:hover {
+  background: rgba(106,90,249,0.13) !important;
+  color: #fff !important;
+}
+
+/* Compact section spacing */
+.sidebar .border-top, .offcanvas .border-top {
+  margin-top: 0.6rem !important;
+  margin-bottom: 0.3rem !important;
+}
+
+.sidebar .nav-pills .nav-link, .offcanvas .nav-pills .nav-link {
+  padding-left: 1.2rem;
+  padding-right: 0.7rem;
+  border-radius: 0 18px 18px 0;
+  margin-bottom: 2px;
+}
+
+/* Main content area */
+.main-content {
+  background: var(--theme-bg-light);
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Cards and modals */
+.card, .modal-content {
+  border-radius: var(--theme-radius);
+  box-shadow: var(--theme-shadow);
+  border: none;
+}
+.card.claim-card {
+  min-height: 340px;
+  transition: box-shadow 0.18s, transform 0.18s;
+}
+.card.claim-card:hover {
+  box-shadow: var(--theme-shadow-hover);
+  transform: scale(1.02);
+}
+
+/* Tab content */
+.tab-content {
+  background: #fff;
+  border-radius: var(--theme-radius);
+  box-shadow: var(--theme-shadow);
+  padding: 25px;
+  margin-top: 20px;
+}
+
+/* Nav pills and tabs */
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+  background: linear-gradient(90deg, var(--theme-primary) 0%, var(--theme-secondary) 100%);
+  color: #fff;
+}
+
+.nav-pills .nav-link {
+  border-radius: 8px;
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.nav-pills .nav-link:hover {
+  background: rgba(106,90,249,0.12);
+  color: #fff;
+}
+
+/* Status badges */
+.badge.bg-warning-subtle {
+  background: #fffbe6 !important;
+  color: #ffc107 !important;
+  border: 1px solid #ffe066;
+}
+.badge.bg-primary-subtle {
+  background: #e7e9fd !important;
+  color: #6a5af9 !important;
+  border: 1px solid #b1aaff;
+}
+.badge.bg-success-subtle {
+  background: #e6f9f0 !important;
+  color: #198754 !important;
+  border: 1px solid #b7f7d8;
+}
+.badge.bg-secondary-subtle {
+  background: #f3f0fa !important;
+  color: #764ba2 !important;
+  border: 1px solid #d1c4e9;
+}
+
+/* Evidence gallery tweaks */
+.evidence-thumb {
+  max-height: 90px;
+  object-fit: cover;
+  border: 1.5px solid #e5e5ef;
+  box-shadow: 0 1px 6px 0 rgba(80,80,120,0.07);
+  transition: transform 0.15s;
+}
+.evidence-thumb:hover {
+  transform: scale(1.04);
+  border-color: var(--theme-primary);
+}
+.evidence-video {
+  max-height: 220px;
+  background: #f8f9fa;
+  border: 1.5px solid #e5e5ef;
+  border-radius: 8px;
+}
+@media (max-width: 600px) {
+  .evidence-thumb {
+    max-height: 60px;
+  }
+  .evidence-video {
+    max-height: 120px;
+  }
+  .card.claim-card {
+    min-height: 260px;
+    padding: 0.5rem 0.3rem;
+  }
+} 

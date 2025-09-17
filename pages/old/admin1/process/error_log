@@ -1,0 +1,27 @@
+[14-Jul-2025 17:42:37 UTC] PHP Warning:  move_uploaded_file(../../uploads/quicklinks/integration_6875418d5237a1.50388292.png): Failed to open stream: No such file or directory in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_add_integration.php on line 27
+[14-Jul-2025 17:42:37 UTC] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpuLirNf&quot; to &quot;../../uploads/quicklinks/integration_6875418d5237a1.50388292.png&quot; in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_add_integration.php on line 27
+[14-Jul-2025 17:57:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php:86
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php on line 86
+[14-Jul-2025 17:59:04 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php:86
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php on line 86
+[14-Jul-2025 17:59:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php:86
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php(86): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php on line 86
+[14-Jul-2025 18:06:36 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php:85
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php(85): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php on line 85
+[14-Jul-2025 18:09:23 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'projectasset.user_permissions' doesn't exist in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php:85
+Stack trace:
+#0 /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php(85): PDOStatement->execute()
+#1 {main}
+  thrown in /home/xj5w46vvqdmp/public_html/projectasset/pages/admin/process/process_permission.php on line 85
